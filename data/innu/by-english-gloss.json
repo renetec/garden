@@ -1,0 +1,3032 @@
+{
+  "almond, seed, pip, pit": [
+    {
+      "english_gloss": "almond, seed, pip, pit",
+      "name": "ushkanaminanish",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de28bfb4-4e9d-11e1-bfae-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une amande, un pépin, un noyau",
+      "themes": [
+        "Berries",
+        "Other words related to berries"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de28bfb4-4e9d-11e1-bfae-001fe2189039"
+    }
+  ],
+  "apple tree": [
+    {
+      "english_gloss": "apple tree",
+      "name": "uapiminakashi",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de035d65-4e9d-11e1-aee4-001fe2189039",
+      "speaker": "MKN Sept 22 2010",
+      "scientific_match": null,
+      "definition_fr": "un pommier",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de035d65-4e9d-11e1-aee4-001fe2189039"
+    },
+    {
+      "english_gloss": "apple tree",
+      "name": "uapiminashkᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de035d67-4e9d-11e1-a763-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un pommier",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de035d67-4e9d-11e1-a763-001fe2189039"
+    }
+  ],
+  "ash tree": [
+    {
+      "english_gloss": "ash tree",
+      "name": "atshimashkᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/atshimashkw.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcf7e0cf-4e9d-11e1-8753-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un frêne",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dcf7e0cf-4e9d-11e1-8753-001fe2189039"
+    }
+  ],
+  "bakeapple, cloudberry": [
+    {
+      "english_gloss": "bakeapple, cloudberry",
+      "name": "shikuteu",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/shikuteu.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/ddc36e30-4e9d-11e1-97fb-001fe2189039",
+      "speaker": "AMA jan 2010",
+      "scientific_match": null,
+      "definition_fr": "une chicouté, une plaquebière",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "ddc36e30-4e9d-11e1-97fb-001fe2189039"
+    }
+  ],
+  "balsam fir": [
+    {
+      "english_gloss": "balsam fir",
+      "name": "innasht",
+      "syllabics": null,
+      "alt_spellings": [
+        "ińnasht"
+      ],
+      "literal_meaning": null,
+      "example_sentence": "Apu tshi nikuteiat innashtat usham pitshuatikuat.",
+      "example_translation": "We cannot cut down fir trees for firewood, for they are too resinous.",
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/innasht_2.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcff0cc4-4e9d-11e1-aaa5-001fe2189039",
+      "speaker": "AMA mai 2010; TAB avr 2010",
+      "scientific_match": "Abies balsamea",
+      "definition_fr": "un sapin baumier",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dcff0cc4-4e9d-11e1-aaa5-001fe2189039"
+    }
+  ],
+  "balsam poplar": [
+    {
+      "english_gloss": "balsam poplar",
+      "name": "mashi-mitush",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd3426c6-4e9d-11e1-bf76-001fe2189039",
+      "speaker": "Clément 1990:101; EP dec 2010",
+      "scientific_match": "Populus balsamifera",
+      "definition_fr": "un peuplier baumier",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd3426c6-4e9d-11e1-bf76-001fe2189039"
+    }
+  ],
+  "beach pea plant": [
+    {
+      "english_gloss": "beach pea plant",
+      "name": "atitshiminanakashi",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcf5bdf0-4e9d-11e1-8cd9-001fe2189039",
+      "speaker": "Clément 1990:95; Marie-Victorin:350",
+      "scientific_match": "Lathyrus maritimus",
+      "definition_fr": "un plant de pois de mer, de gesse maritime",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dcf5bdf0-4e9d-11e1-8cd9-001fe2189039"
+    }
+  ],
+  "bearberry": [
+    {
+      "english_gloss": "bearberry",
+      "name": "atikuminan",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Mitshena atikuminana nete Akaneshau-shipissit.",
+      "example_translation": "There are a lot of bearberries at Akaneshau-shipiss River.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcf45e62-4e9d-11e1-a348-001fe2189039",
+      "speaker": "TAB nov 2008",
+      "scientific_match": null,
+      "definition_fr": "un fruit de l'arctostaphyle raisin-d'ours",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dcf45e62-4e9d-11e1-a348-001fe2189039"
+    }
+  ],
+  "berry": [
+    {
+      "english_gloss": "berry",
+      "name": "min",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d133138f-6446-11e2-afb9-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un petit fruit, une baie",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "d133138f-6446-11e2-afb9-60d819aca6eb"
+    },
+    {
+      "english_gloss": "berry",
+      "name": "minish",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd42a578-4e9d-11e1-9229-001fe2189039",
+      "speaker": "MKN juin 2010",
+      "scientific_match": null,
+      "definition_fr": "un petit fruit, une baie",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd42a578-4e9d-11e1-9229-001fe2189039"
+    }
+  ],
+  "berry of a type of mountain ash (not identified)": [
+    {
+      "english_gloss": "berry of a type of mountain ash (not identified)",
+      "name": "tetamin",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dddc2708-4e9d-11e1-ba10-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "le fruit d'une sorte de sorbier (non identifiée)",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dddc2708-4e9d-11e1-ba10-001fe2189039"
+    }
+  ],
+  "berry of a type of plant (mountain holly <i>nemopanthus mucronata</i> ?)": [
+    {
+      "english_gloss": "berry of a type of plant (mountain holly <i>Nemopanthus mucronata</i> ?)",
+      "name": "nipiminan",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd7463d7-4e9d-11e1-bf0d-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Nemopanthus mucronata",
+      "definition_fr": "le fruit d'une sorte de plante (faux houx <i>Nemopanthus mucronata</i> ?)",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd7463d7-4e9d-11e1-bf0d-001fe2189039"
+    }
+  ],
+  "berry of the blue bead lily  and other non-edible plants": [
+    {
+      "english_gloss": "berry of the blue bead lily  and other non-edible plants",
+      "name": "anikamin(an)",
+      "syllabics": null,
+      "alt_spellings": [
+        "ańikamin(an)",
+        "anikamin",
+        "anikaminan"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dce1c0c3-4e9d-11e1-92a8-001fe2189039",
+      "speaker": "Clément 1990:94; 4L juin 2007",
+      "scientific_match": "Clintonia borealis",
+      "definition_fr": "le fruit de la clintonie boréale et d'autres plantes non comestibles",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dce1c0c3-4e9d-11e1-92a8-001fe2189039"
+    }
+  ],
+  "birch (generic); paper birch, white birch": [
+    {
+      "english_gloss": "birch (generic); paper birch, white birch",
+      "name": "ushkuai",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Ushkuai iapatshiakanit peshauakanitaui ashamashkuat.",
+      "example_translation": "It is paper birch that is used to make snowshoe frames.",
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/ushkuai_2.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de29d12b-4e9d-11e1-a360-001fe2189039",
+      "speaker": "4L fev 2008; MKN juin 2010; MAR oct 2011",
+      "scientific_match": "Betula papyrifera",
+      "definition_fr": "un bouleau (générique); un bouleau à papier",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de29d12b-4e9d-11e1-a360-001fe2189039"
+    }
+  ],
+  "birch bracket fungus": [
+    {
+      "english_gloss": "birch bracket fungus",
+      "name": "pushakan",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/ddb404e0-4e9d-11e1-b553-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Polyporus betulinus",
+      "definition_fr": "le polypore du bouleau",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun animate",
+      "uuid": "ddb404e0-4e9d-11e1-b553-001fe2189039"
+    }
+  ],
+  "black currant, berry of the prickly black currant plant": [
+    {
+      "english_gloss": "black currant, berry of the prickly black currant plant",
+      "name": "kakumin",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd0e286a-4e9d-11e1-8f86-001fe2189039",
+      "speaker": "SB dec 2007; MKN mai 2012",
+      "scientific_match": null,
+      "definition_fr": "une gadelle noire, le fruit du gadellier lacustre",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd0e286a-4e9d-11e1-8f86-001fe2189039"
+    }
+  ],
+  "black spruce": [
+    {
+      "english_gloss": "black spruce",
+      "name": "sheshekatikᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/sheshekatikw_2.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/ddc039e3-4e9d-11e1-b5c6-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Picea mariana",
+      "definition_fr": "une épinette noire",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "ddc039e3-4e9d-11e1-b5c6-001fe2189039"
+    },
+    {
+      "english_gloss": "black spruce",
+      "name": "ushkatikᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Ushkatikuat tshishinueuat kuetuatshanuti pepunniti.",
+      "example_translation": "Black spruce gives off a good heat when it is used as firewood in the winter.",
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/ushkatikw.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d1a33a80-6446-11e2-a767-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": "Picea mariana",
+      "definition_fr": "une épinette noire",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "d1a33a80-6446-11e2-a767-60d819aca6eb"
+    }
+  ],
+  "blackberry (nl), crowberry": [
+    {
+      "english_gloss": "blackberry (NL), crowberry",
+      "name": "assimin(an)",
+      "syllabics": null,
+      "alt_spellings": [
+        "assiminan",
+        "assimin"
+      ],
+      "literal_meaning": null,
+      "example_sentence": "Assiminana apishish kashiuashiua, mitshinanua, uikana.",
+      "example_translation": "The crowberries are a bit sweet, they can be eaten, they taste good.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcf1c654-4e9d-11e1-8b8b-001fe2189039",
+      "speaker": "4L juin 2007; AMA mai 2009; MKN fev 2011",
+      "scientific_match": null,
+      "definition_fr": "une graine noire, le fruit de la camarine noire",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dcf1c654-4e9d-11e1-8b8b-001fe2189039"
+    }
+  ],
+  "blade of grass or hay": [
+    {
+      "english_gloss": "blade of grass or hay",
+      "name": "mashkushu",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d12e7fb0-6446-11e2-8f01-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un brin d'herbe ou de foin",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "d12e7fb0-6446-11e2-8f01-60d819aca6eb"
+    }
+  ],
+  "blade of grass, stalk of hay": [
+    {
+      "english_gloss": "blade of grass, stalk of hay",
+      "name": "mashkushi",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Peta ne mashkushi, nui apashtan.",
+      "example_translation": "Bring that stalk of hay, I need it.",
+      "audio_url": "https://dictionary-api.innu-aimun.ca/audio/east/EST_mashkushi_un_brin_d'herbe-de_foin_JM.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd342736-4e9d-11e1-9e07-001fe2189039",
+      "speaker": "TAB juil 2009",
+      "scientific_match": null,
+      "definition_fr": "un brin d'herbe, de foin",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd342736-4e9d-11e1-9e07-001fe2189039"
+    }
+  ],
+  "blue bead lily, yellow clintonia": [
+    {
+      "english_gloss": "blue bead lily, yellow clintonia",
+      "name": "atapakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcf2fed1-4e9d-11e1-a4c9-001fe2189039",
+      "speaker": "Clément 1990:95",
+      "scientific_match": "Clintonia borealis",
+      "definition_fr": "une clintonie boréale",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dcf2fed1-4e9d-11e1-a4c9-001fe2189039"
+    },
+    {
+      "english_gloss": "blue bead lily, yellow clintonia",
+      "name": "kashkashkatapakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd152d27-4e9d-11e1-93b1-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Clintonia borealis",
+      "definition_fr": "une clintonie boréale",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd152d27-4e9d-11e1-93b1-001fe2189039"
+    }
+  ],
+  "blueberry": [
+    {
+      "english_gloss": "blueberry",
+      "name": "inniminan",
+      "syllabics": null,
+      "alt_spellings": [
+        "ińniminan"
+      ],
+      "literal_meaning": null,
+      "example_sentence": "Mitshena atishia anite e takuaki inniminana.",
+      "example_translation": "Where there are blueberries, there are many small bushes.",
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/east/inniminan.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcff33d9-4e9d-11e1-bdc4-001fe2189039",
+      "speaker": "AMA nov 2010; MKN fev 2011; YM mar 2011",
+      "scientific_match": null,
+      "definition_fr": "un bleuet",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dcff33d9-4e9d-11e1-bdc4-001fe2189039"
+    }
+  ],
+  "blueberry rake": [
+    {
+      "english_gloss": "blueberry rake",
+      "name": "tapitsheikan",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/tapitsheikan.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d177e4c1-6446-11e2-ab40-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "le peigne qu'on utilise pour cueillir les bleuets",
+      "themes": [
+        "Berries",
+        "Other words related to berries"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "d177e4c1-6446-11e2-ab40-60d819aca6eb"
+    }
+  ],
+  "bog blueberry, bog bilberry": [
+    {
+      "english_gloss": "bog blueberry, bog bilberry",
+      "name": "nissimin(an)",
+      "syllabics": null,
+      "alt_spellings": [
+        "nissiminan",
+        "nissimin"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd7cef5c-4e9d-11e1-ad4c-001fe2189039",
+      "speaker": "Clément 1990:103; AMA nov 2010",
+      "scientific_match": "Vaccinium uliginosum",
+      "definition_fr": "l'airelle des marécages",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd7cef5c-4e9d-11e1-ad4c-001fe2189039"
+    }
+  ],
+  "bunchberry": [
+    {
+      "english_gloss": "bunchberry",
+      "name": "shashakuminan",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/ddba4675-4e9d-11e1-91f9-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "le fruit du quatre-temps, du cornouiller du Canada",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "ddba4675-4e9d-11e1-91f9-001fe2189039"
+    }
+  ],
+  "bunchberry plant": [
+    {
+      "english_gloss": "bunchberry plant",
+      "name": "shashakuminanakashi",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/ddba4676-4e9d-11e1-b72c-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Cornus canadensis",
+      "definition_fr": "un quatre-temps, un cornouiller du Canada",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "ddba4676-4e9d-11e1-b72c-001fe2189039"
+    }
+  ],
+  "caribou moss": [
+    {
+      "english_gloss": "caribou moss",
+      "name": "uapitsheushkamikᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Pepunniti uapitsheushkamikunu matshit atikᵘ.",
+      "example_translation": "In winter, it is caribou moss that the caribou eat.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de0447c9-4e9d-11e1-9b29-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "du lichen à caribou , de la mousse à caribou",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de0447c9-4e9d-11e1-9b29-001fe2189039"
+    }
+  ],
+  "clubmoss": [
+    {
+      "english_gloss": "clubmoss",
+      "name": "kakauat",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/audio/central/CENTRE_kakauat_un_lycopode_PJ.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d11c7e4f-6446-11e2-8bd8-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un lycopode",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun, inanimate, participle Nominalization",
+      "uuid": "d11c7e4f-6446-11e2-8bd8-60d819aca6eb"
+    }
+  ],
+  "cranberry, marshberry": [
+    {
+      "english_gloss": "cranberry, marshberry",
+      "name": "massekuminan",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd3697bb-4e9d-11e1-bf8d-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un atoca, une canneberge",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd3697bb-4e9d-11e1-bf8d-001fe2189039"
+    }
+  ],
+  "creeping snowberry": [
+    {
+      "english_gloss": "creeping snowberry",
+      "name": "pineminanish",
+      "syllabics": null,
+      "alt_spellings": [
+        "pińeminanish"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d165200f-6446-11e2-86ed-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "le fruit du petit thé",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "d165200f-6446-11e2-86ed-60d819aca6eb"
+    }
+  ],
+  "creeping snowberry (lit. ‘small nit')": [
+    {
+      "english_gloss": "creeping snowberry (lit. ‘small nit')",
+      "name": "tshitshinakuss",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/ddfd69f5-4e9d-11e1-b101-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "le fruit du petit thé des bois (litt. ‘petite lente')",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "ddfd69f5-4e9d-11e1-b101-001fe2189039"
+    }
+  ],
+  "dead, damp, rotted tree, which glows at night": [
+    {
+      "english_gloss": "dead, damp, rotted tree, which glows at night",
+      "name": "uashtuetakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de083f64-4e9d-11e1-beac-001fe2189039",
+      "speaker": "MKN fev 2011",
+      "scientific_match": null,
+      "definition_fr": "un arbre mort, pourri, mouillé, qui est luisant la nuit",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de083f64-4e9d-11e1-beac-001fe2189039"
+    }
+  ],
+  "dogberry tea": [
+    {
+      "english_gloss": "dogberry tea",
+      "name": "mashkuminakashiuapui",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd342730-4e9d-11e1-a280-001fe2189039",
+      "speaker": "TAB dec 2009",
+      "scientific_match": null,
+      "definition_fr": "une tisane de cormier, de sorbier d'Amérique",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd342730-4e9d-11e1-a280-001fe2189039"
+    }
+  ],
+  "dogberry, mountain ash berry": [
+    {
+      "english_gloss": "dogberry, mountain ash berry",
+      "name": "mashkumin(an)",
+      "syllabics": null,
+      "alt_spellings": [
+        "mashkuminan",
+        "mashkumin"
+      ],
+      "literal_meaning": null,
+      "example_sentence": "Mashkᵘ mishta-uitshishtamᵘ mashkumina.",
+      "example_translation": "Bears like mountain ash berries a lot.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd342731-4e9d-11e1-a4df-001fe2189039",
+      "speaker": "TAB dec 2009; 4L juin 2007; AMA jan 2010",
+      "scientific_match": null,
+      "definition_fr": "le fruit du cormier, du sorbier d'Amérique",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd342731-4e9d-11e1-a4df-001fe2189039"
+    }
+  ],
+  "dogberry, mountain ash tree (<i>sorbus americana</i>": [
+    {
+      "english_gloss": "dogberry, mountain ash tree (<i>Sorbus americana</i>",
+      "name": "mashkumin(an)akashi",
+      "syllabics": null,
+      "alt_spellings": [
+        "mashkuminanakashi",
+        "mashkuminakashi"
+      ],
+      "literal_meaning": null,
+      "example_sentence": "Mishta-minuashu meshkanau pepamute-aiamianuti eshpish tshematakaniti mashkuminakashia.",
+      "example_translation": "The road where the procession is held is very beautiful since some ash trees were planted.",
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/mashkuminakashi.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd342732-4e9d-11e1-9163-001fe2189039",
+      "speaker": "TAB dec 2009; AMA jan 2010; MKN nov 2011",
+      "scientific_match": "Sorbus americana",
+      "definition_fr": "un cormier, un sorbier d'Amérique (<i>Sorbus americana</i>)",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate or inanimate",
+      "uuid": "dd342732-4e9d-11e1-9163-001fe2189039"
+    }
+  ],
+  "dry birch tree": [
+    {
+      "english_gloss": "dry birch tree",
+      "name": "ushkuetakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de2a4650-4e9d-11e1-b97d-001fe2189039",
+      "speaker": "MKN juin 2010; YM dec 2010",
+      "scientific_match": null,
+      "definition_fr": "un bouleau sec",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de2a4650-4e9d-11e1-b97d-001fe2189039"
+    }
+  ],
+  "dry fir tree (standing dead)": [
+    {
+      "english_gloss": "dry fir tree (standing dead)",
+      "name": "innashtitakᵘ",
+      "syllabics": null,
+      "alt_spellings": [
+        "ińnashtitakᵘ"
+      ],
+      "literal_meaning": null,
+      "example_sentence": "Innashtitakuat mishta-mitshetuat anite uet nikuteian.",
+      "example_translation": "Standing dead fir trees are very numerous at the place where I cut some firewood.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcff0ccb-4e9d-11e1-80ba-001fe2189039",
+      "speaker": "TAB avr 2010; YM avr 2010",
+      "scientific_match": null,
+      "definition_fr": "un sapin sec (mort debout)",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dcff0ccb-4e9d-11e1-80ba-001fe2189039"
+    }
+  ],
+  "dry jack pine tree": [
+    {
+      "english_gloss": "dry Jack pine tree",
+      "name": "ussissitakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de2da1b5-4e9d-11e1-b2c7-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un pin gris sec",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de2da1b5-4e9d-11e1-b2c7-001fe2189039"
+    }
+  ],
+  "dry rotted tree with a hard consistency": [
+    {
+      "english_gloss": "dry rotted tree with a hard consistency",
+      "name": "uishkatshanitakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d1990150-6446-11e2-a31e-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre sec pourri de consistance dure",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "d1990150-6446-11e2-a31e-60d819aca6eb"
+    }
+  ],
+  "dry standing black spruce": [
+    {
+      "english_gloss": "dry standing black spruce",
+      "name": "ushkatikutakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Ushkatikutakᵘ apu nita kutuatsheian usham tshishinueu.",
+      "example_translation": "I never use dry black spruce as firewood, because it gives off too much heat.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de29830b-4e9d-11e1-80f4-001fe2189039",
+      "speaker": "TAB fev 2011",
+      "scientific_match": null,
+      "definition_fr": "une épinette noire sèche (morte debout)",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de29830b-4e9d-11e1-80f4-001fe2189039"
+    }
+  ],
+  "dry standing black spruce tree": [
+    {
+      "english_gloss": "dry standing black spruce tree",
+      "name": "sheshekatikutakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/ddc039e7-4e9d-11e1-a4ac-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une épinette noire sèche (morte debout)",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "ddc039e7-4e9d-11e1-a4ac-001fe2189039"
+    }
+  ],
+  "dry standing quaking aspen tree": [
+    {
+      "english_gloss": "dry standing quaking aspen tree",
+      "name": "mitushitakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd4bf44a-4e9d-11e1-b39c-001fe2189039",
+      "speaker": "AMA nov 2010; MKN fev 2011",
+      "scientific_match": null,
+      "definition_fr": "un peuplier faux-tremble sec (mort debout)",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd4bf44a-4e9d-11e1-b39c-001fe2189039"
+    }
+  ],
+  "dry tamarack, larch": [
+    {
+      "english_gloss": "dry tamarack, larch",
+      "name": "uatshinakanitakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de0929c4-4e9d-11e1-8880-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un mélèze sec",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de0929c4-4e9d-11e1-8880-001fe2189039"
+    }
+  ],
+  "dry topped off tree": [
+    {
+      "english_gloss": "dry topped off tree",
+      "name": "tshimanashkatutakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dde80d30-4e9d-11e1-bcdf-001fe2189039",
+      "speaker": "TAB oct 2009",
+      "scientific_match": null,
+      "definition_fr": "un arbre sec écimé",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dde80d30-4e9d-11e1-bcdf-001fe2189039"
+    }
+  ],
+  "dry tree in a burnt-over area": [
+    {
+      "english_gloss": "dry tree in a burnt-over area",
+      "name": "uipushkassitakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de1585da-4e9d-11e1-a486-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre sec dans un brulis",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de1585da-4e9d-11e1-a486-001fe2189039"
+    }
+  ],
+  "dry tree with bark punctured, pecked away at by woodpeckers": [
+    {
+      "english_gloss": "dry tree with bark punctured, pecked away at by woodpeckers",
+      "name": "uishatueutakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de167033-4e9d-11e1-8dda-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre sec écorcé picoré par les pic-bois",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de167033-4e9d-11e1-8dda-001fe2189039"
+    }
+  ],
+  "dwarf raspberry": [
+    {
+      "english_gloss": "dwarf raspberry",
+      "name": "anikutshaumin",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dce1e7d6-4e9d-11e1-bc3c-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une catherinette",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dce1e7d6-4e9d-11e1-bc3c-001fe2189039"
+    }
+  ],
+  "eastern paper birch": [
+    {
+      "english_gloss": "eastern paper birch",
+      "name": "innikuai",
+      "syllabics": null,
+      "alt_spellings": [
+        "ińnikuai"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/innikuai.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcff33d5-4e9d-11e1-ae82-001fe2189039",
+      "speaker": "Clément 1990:96; NM avr 2009",
+      "scientific_match": "Betula cordifolia",
+      "definition_fr": "un bouleau à feuilles cordées",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dcff33d5-4e9d-11e1-ae82-001fe2189039"
+    },
+    {
+      "english_gloss": "eastern paper birch",
+      "name": "innishkuai",
+      "syllabics": null,
+      "alt_spellings": [
+        "ińnishkuai"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/west/innishkuai.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcffa905-4e9d-11e1-94fd-001fe2189039",
+      "speaker": "LD mai 2010 (courr)",
+      "scientific_match": "Betula cordifolia",
+      "definition_fr": "un bouleau à feuilles cordées",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dcffa905-4e9d-11e1-94fd-001fe2189039"
+    }
+  ],
+  "fern": [
+    {
+      "english_gloss": "fern",
+      "name": "mashkushu",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d12e7fb1-6446-11e2-8c7e-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une fougère",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "d12e7fb1-6446-11e2-8c7e-60d819aca6eb"
+    }
+  ],
+  "flower": [
+    {
+      "english_gloss": "flower",
+      "name": "uapikun",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Katshi tshimuaki, mishta-minu-nitautshina uapikuna.",
+      "example_translation": "After it has rained, the flowers grow very well.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de033650-4e9d-11e1-a45e-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une fleur",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de033650-4e9d-11e1-a45e-001fe2189039"
+    }
+  ],
+  "foliose lichen (several species, including lungwort and bottle brush shield lichen)": [
+    {
+      "english_gloss": "foliose lichen (several species, including lungwort and bottle brush shield lichen)",
+      "name": "anik-apakuai",
+      "syllabics": null,
+      "alt_spellings": [
+        "ańik-apakuai"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dce1c0c5-4e9d-11e1-9b8c-001fe2189039",
+      "speaker": "Clément 1990:93; MKN juil 2011",
+      "scientific_match": null,
+      "definition_fr": "un lichen foliacé (plusieurs espèces dont le lichen pulmonaire et la parmélie grise)",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun animate or inanimate",
+      "uuid": "dce1c0c5-4e9d-11e1-9b8c-001fe2189039"
+    }
+  ],
+  "generic term for labrador tea and sheep laurel (kalmia)": [
+    {
+      "english_gloss": "generic term for Labrador tea and sheep laurel (Kalmia)",
+      "name": "pinemishi",
+      "syllabics": null,
+      "alt_spellings": [
+        "pińemishi"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dda89332-4e9d-11e1-8e96-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "générique pour le thé du Labrador et le kalmia à feuilles étroites",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dda89332-4e9d-11e1-8e96-001fe2189039"
+    }
+  ],
+  "good place for berries": [
+    {
+      "english_gloss": "good place for berries",
+      "name": "ushatshimin",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Penunik shash apu takuannit ushatshiminim, pikuaikannishapan nene.",
+      "example_translation": "Veronica no longer has her spot for berry picking, it was destroyed by the machinery.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de2627a8-4e9d-11e1-9233-001fe2189039",
+      "speaker": "ZB fev 2006, juin 2007; SB mar 2008; TAB oct 2009; 4L fev 2008",
+      "scientific_match": null,
+      "definition_fr": "un bon endroit pour les petits fruits",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de2627a8-4e9d-11e1-9233-001fe2189039"
+    }
+  ],
+  "gooseberry": [
+    {
+      "english_gloss": "gooseberry",
+      "name": "shapumin",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/audio/central/CENTRE_shapumin_une-groseille_ACT.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/ddb95c15-4e9d-11e1-beb8-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une groseille",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun animate or inanimate",
+      "uuid": "ddb95c15-4e9d-11e1-beb8-001fe2189039"
+    }
+  ],
+  "green blueberry": [
+    {
+      "english_gloss": "green blueberry",
+      "name": "atitshi",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcf596eb-4e9d-11e1-8b5b-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "le fruit vert du bleuet",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dcf596eb-4e9d-11e1-8b5b-001fe2189039"
+    }
+  ],
+  "half-dry, half-green tree": [
+    {
+      "english_gloss": "half-dry, half-green tree",
+      "name": "ukapanikashkᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de1bc763-4e9d-11e1-8e35-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre mi-vert, mi-sec",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de1bc763-4e9d-11e1-8e35-001fe2189039"
+    }
+  ],
+  "highbush cranberry, squashberry": [
+    {
+      "english_gloss": "highbush cranberry, squashberry",
+      "name": "mushumin",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd556a22-4e9d-11e1-ba4d-001fe2189039",
+      "speaker": "MKN Sept 23 2010; MKN fev 2011",
+      "scientific_match": null,
+      "definition_fr": "le pimbina, le fruit de la viorne",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd556a22-4e9d-11e1-ba4d-001fe2189039"
+    }
+  ],
+  "iris": [
+    {
+      "english_gloss": "iris",
+      "name": "utshashkuanuiu-mashkushu",
+      "syllabics": null,
+      "alt_spellings": [
+        "utshashkuańuiu-mashkushu"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de3590f5-4e9d-11e1-8919-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un plant d'iris",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de3590f5-4e9d-11e1-8919-001fe2189039"
+    }
+  ],
+  "jack pine": [
+    {
+      "english_gloss": "Jack pine",
+      "name": "ussishk",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/ussishk_2.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de2d7aa6-4e9d-11e1-b0a2-001fe2189039",
+      "speaker": "Clément 1990:108; AMA nov 2010; EP dec 2010; MKN fev 2011",
+      "scientific_match": "Pinus divaricata",
+      "definition_fr": "un pin gris",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de2d7aa6-4e9d-11e1-b0a2-001fe2189039"
+    }
+  ],
+  "juniper berry": [
+    {
+      "english_gloss": "juniper berry",
+      "name": "kakatshimin",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd0e284a-4e9d-11e1-9004-001fe2189039",
+      "speaker": "AMA nov 22 2009",
+      "scientific_match": null,
+      "definition_fr": "une baie de genévrier",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd0e284a-4e9d-11e1-9004-001fe2189039"
+    }
+  ],
+  "labrador tea": [
+    {
+      "english_gloss": "Labrador tea",
+      "name": "ikuta",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcfe7089-4e9d-11e1-ae37-001fe2189039",
+      "speaker": "Clément 1990:96",
+      "scientific_match": "Ledum groenlandicum",
+      "definition_fr": "le thé du Labrador",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dcfe7089-4e9d-11e1-ae37-001fe2189039"
+    },
+    {
+      "english_gloss": "Labrador tea",
+      "name": "minuepakᵘ",
+      "syllabics": null,
+      "alt_spellings": [
+        "mińuepakᵘ"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd44a140-4e9d-11e1-ab8f-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Ledum groenlandicum",
+      "definition_fr": "le thé du Labrador",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd44a140-4e9d-11e1-ab8f-001fe2189039"
+    }
+  ],
+  "labrador tea plant": [
+    {
+      "english_gloss": "Labrador tea plant",
+      "name": "ikutakashi",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcfe978f-4e9d-11e1-ba24-001fe2189039",
+      "speaker": "MKN juin 2010",
+      "scientific_match": "Ledum groenlandicum",
+      "definition_fr": "le thé du Labrador",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dcfe978f-4e9d-11e1-ba24-001fe2189039"
+    }
+  ],
+  "large mouse-eared chickweed": [
+    {
+      "english_gloss": "large mouse-eared chickweed",
+      "name": "ashpapuan-nipish",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcecbd49-4e9d-11e1-9148-001fe2189039",
+      "speaker": "Flore Laurentienne",
+      "scientific_match": "Cerastium vulgatum",
+      "definition_fr": "la céraiste vulgaire",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dcecbd49-4e9d-11e1-9148-001fe2189039"
+    }
+  ],
+  "leaf": [
+    {
+      "english_gloss": "leaf",
+      "name": "nipish",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd74b1fb-4e9d-11e1-b627-001fe2189039",
+      "speaker": "4L fev 2008",
+      "scientific_match": null,
+      "definition_fr": "une feuille (d'arbre)",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd74b1fb-4e9d-11e1-b627-001fe2189039"
+    }
+  ],
+  "leaf of water lily, bullhead lily, water arum": [
+    {
+      "english_gloss": "leaf of water lily, bullhead lily, water arum",
+      "name": "ussiteshu",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d1a58470-6446-11e2-bf4e-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une feuille de nénufar, de calla des marais",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun animate",
+      "uuid": "d1a58470-6446-11e2-bf4e-60d819aca6eb"
+    },
+    {
+      "english_gloss": "leaf of water lily, bullhead lily, water arum",
+      "name": "utshishteshu",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de37daea-4e9d-11e1-94ec-001fe2189039",
+      "speaker": "LAB-TOP 47; PA nd; 4L jan 2009",
+      "scientific_match": null,
+      "definition_fr": "une feuille de nénufar, de calla des marais",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de37daea-4e9d-11e1-94ec-001fe2189039"
+    }
+  ],
+  "living tree": [
+    {
+      "english_gloss": "living tree",
+      "name": "tshikashkashkᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dde5c39e-4e9d-11e1-8dc9-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre vert",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dde5c39e-4e9d-11e1-8dc9-001fe2189039"
+    }
+  ],
+  "moss (genus <i>polytrichum</i>)": [
+    {
+      "english_gloss": "moss (genus <i>Polytrichum</i>)",
+      "name": "uishaushkamikᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de17338a-4e9d-11e1-af0f-001fe2189039",
+      "speaker": "EP mar 2011",
+      "scientific_match": null,
+      "definition_fr": "de la mousse (genre <i>Polytrichum</i>)",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de17338a-4e9d-11e1-af0f-001fe2189039"
+    }
+  ],
+  "mushroom": [
+    {
+      "english_gloss": "mushroom",
+      "name": "pishimuss",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d1665890-6446-11e2-a0ad-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un champignon",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun animate",
+      "uuid": "d1665890-6446-11e2-a0ad-60d819aca6eb"
+    },
+    {
+      "english_gloss": "mushroom",
+      "name": "ushkuetui",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/ushkuetui.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d1a3889f-6446-11e2-b13c-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un champignon",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun animate",
+      "uuid": "d1a3889f-6446-11e2-b13c-60d819aca6eb"
+    }
+  ],
+  "northern white cedar": [
+    {
+      "english_gloss": "northern white cedar",
+      "name": "massishk",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Apu tat ute massishk, mishkut nanitam akuauku.",
+      "example_translation": "There are no cedars here, however, there are always some washing up on the shore.",
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/massishk_2.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd3697e9-4e9d-11e1-be23-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Thuya occidentalis",
+      "definition_fr": "un cèdre, un thuya",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd3697e9-4e9d-11e1-be23-001fe2189039"
+    }
+  ],
+  "oat plant": [
+    {
+      "english_gloss": "oat plant",
+      "name": "nauen-mashkushu",
+      "syllabics": null,
+      "alt_spellings": [
+        "ńauen-mashkushu"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd6a51b7-4e9d-11e1-bad5-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un plant d'avoine",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd6a51b7-4e9d-11e1-bad5-001fe2189039"
+    }
+  ],
+  "paper birch, white birch": [
+    {
+      "english_gloss": "paper birch, white birch",
+      "name": "pitaushkuai",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/pitaushkuai.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/ddaf7104-4e9d-11e1-8a9a-001fe2189039",
+      "speaker": "4L Jan 2007",
+      "scientific_match": "Betula papyrifera",
+      "definition_fr": "un bouleau à papier",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "ddaf7104-4e9d-11e1-8a9a-001fe2189039"
+    }
+  ],
+  "partly rotted dry tree": [
+    {
+      "english_gloss": "partly rotted dry tree",
+      "name": "assiutakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcf21470-4e9d-11e1-b2e4-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre sec à moitié pourri",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dcf21470-4e9d-11e1-b2e4-001fe2189039"
+    }
+  ],
+  "partridgeberry, mountain cranberry, lingonberry": [
+    {
+      "english_gloss": "partridgeberry, mountain cranberry, lingonberry",
+      "name": "uishatshimin(an)",
+      "syllabics": null,
+      "alt_spellings": [
+        "uishatshiminan",
+        "uishatshimin"
+      ],
+      "literal_meaning": null,
+      "example_sentence": "Mishta-mitshena uishatshiminana nete Nutashkuanit.",
+      "example_translation": "At Natashquan there are a lot of partridgeberries.",
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/uishatshimin.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de169743-4e9d-11e1-916f-001fe2189039",
+      "speaker": "4L juin 2007; MAR oct 2011",
+      "scientific_match": null,
+      "definition_fr": "une graine rouge, une airelle vigne-d'Ida",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de169743-4e9d-11e1-916f-001fe2189039"
+    }
+  ],
+  "peat moss, sphagnum": [
+    {
+      "english_gloss": "peat moss, sphagnum",
+      "name": "massekushkamikᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Massekushkamikᵘ iapashtaian kiashinamani nitassikᵘ.",
+      "example_translation": "I use peat moss to wipe out my pot.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd3697c4-4e9d-11e1-9125-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "de la mousse de tourbière, de la sphaigne",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd3697c4-4e9d-11e1-9125-001fe2189039"
+    }
+  ],
+  "pin cherry": [
+    {
+      "english_gloss": "pin cherry",
+      "name": "upueiminan",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de251631-4e9d-11e1-bec6-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une merise",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de251631-4e9d-11e1-bec6-001fe2189039"
+    }
+  ],
+  "pin cherry tree": [
+    {
+      "english_gloss": "pin cherry tree",
+      "name": "upueiminanakashi",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/upueiminanakashi.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de251632-4e9d-11e1-8d15-001fe2189039",
+      "speaker": "MAR oct 2011",
+      "scientific_match": "Prunus pennsylvanica",
+      "definition_fr": "un petit merisier",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de251632-4e9d-11e1-8d15-001fe2189039"
+    }
+  ],
+  "pine tree": [
+    {
+      "english_gloss": "pine tree",
+      "name": "unuiashikᵘ",
+      "syllabics": null,
+      "alt_spellings": [
+        "uńuiashikᵘ"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/unuiashikw.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de21bad2-4e9d-11e1-a61d-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un pin",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de21bad2-4e9d-11e1-a61d-001fe2189039"
+    }
+  ],
+  "pit, seed, pip": [
+    {
+      "english_gloss": "pit, seed, pip",
+      "name": "ushkanaminan",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de28bfb3-4e9d-11e1-a373-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un noyau, un pépin",
+      "themes": [
+        "Berries",
+        "Other words related to berries"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de28bfb3-4e9d-11e1-a373-001fe2189039"
+    },
+    {
+      "english_gloss": "pit, seed, pip",
+      "name": "ushkanaminauan",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de28bfb5-4e9d-11e1-9e9d-001fe2189039",
+      "speaker": "MKN juin 2012",
+      "scientific_match": null,
+      "definition_fr": "un noyau, un pépin",
+      "themes": [
+        "Berries",
+        "Other words related to berries"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de28bfb5-4e9d-11e1-9e9d-001fe2189039"
+    }
+  ],
+  "pitcher plant": [
+    {
+      "english_gloss": "pitcher plant",
+      "name": "anikatash",
+      "syllabics": null,
+      "alt_spellings": [
+        "ańikatash"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dce1c0cb-4e9d-11e1-a1a5-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Sarracenia purpurea",
+      "definition_fr": "un petit cochon, une sarracénie pourpre",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dce1c0cb-4e9d-11e1-a1a5-001fe2189039"
+    },
+    {
+      "english_gloss": "pitcher plant",
+      "name": "anitshikata",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Anitshikata anite massekut tekuaki.",
+      "example_translation": "It is in the marshes that pitcher-plants are found.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dce36e76-4e9d-11e1-bb7a-001fe2189039",
+      "speaker": "MKN aug 2011",
+      "scientific_match": "Sarracenia purpurea",
+      "definition_fr": "un petit cochon, une sarracénie pourpre",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dce36e76-4e9d-11e1-bb7a-001fe2189039"
+    },
+    {
+      "english_gloss": "pitcher plant",
+      "name": "anitshitash",
+      "syllabics": null,
+      "alt_spellings": [
+        "ańitshitash"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dce36e77-4e9d-11e1-8f68-001fe2189039",
+      "speaker": "MKN fev 2011",
+      "scientific_match": "Sarracenia purpurea",
+      "definition_fr": "un petit cochon, une sarracénie pourpre",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dce36e77-4e9d-11e1-8f68-001fe2189039"
+    }
+  ],
+  "puffball mushroom": [
+    {
+      "english_gloss": "puffball mushroom",
+      "name": "kapiputepanit",
+      "syllabics": null,
+      "alt_spellings": [
+        "kapiputepańit"
+      ],
+      "literal_meaning": null,
+      "example_sentence": "Kapiputepanit apashtakanipan ueshkat peshkushtunanuti.",
+      "example_translation": "A puffball was used in the past when people had a nosebleed.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd12e36e-4e9d-11e1-bd17-001fe2189039",
+      "speaker": "TAB nov 2008; 4L juin 2009; TAB mar 2012",
+      "scientific_match": null,
+      "definition_fr": "une vesse-de-loup (champignon)",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun, animate, participle, Nominalization",
+      "uuid": "dd12e36e-4e9d-11e1-bd17-001fe2189039"
+    }
+  ],
+  "quaking aspen, trembling aspen": [
+    {
+      "english_gloss": "quaking aspen, trembling aspen",
+      "name": "mitush",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/mitush_2.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd4bf446-4e9d-11e1-bf26-001fe2189039",
+      "speaker": "EP dec 2010; AMA nov 2010",
+      "scientific_match": "Populus tremuloides",
+      "definition_fr": "un tremble, un peuplier faux-tremble",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd4bf446-4e9d-11e1-bf26-001fe2189039"
+    }
+  ],
+  "raspberry": [
+    {
+      "english_gloss": "raspberry",
+      "name": "anushkan",
+      "syllabics": null,
+      "alt_spellings": [
+        "ańushkan"
+      ],
+      "literal_meaning": null,
+      "example_sentence": "Anushkanat nimaushun.",
+      "example_translation": "I am picking raspberries.",
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/anushkan.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dce3e3a2-4e9d-11e1-b702-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une framboise",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dce3e3a2-4e9d-11e1-b702-001fe2189039"
+    }
+  ],
+  "raspberry bud": [
+    {
+      "english_gloss": "raspberry bud",
+      "name": "anushkanaminan",
+      "syllabics": null,
+      "alt_spellings": [
+        "ańushkanaminan"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dce3e3a3-4e9d-11e1-9dcd-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un bouton de framboise",
+      "themes": [
+        "Berries",
+        "Other words related to berries"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dce3e3a3-4e9d-11e1-9dcd-001fe2189039"
+    }
+  ],
+  "red currant": [
+    {
+      "english_gloss": "red currant",
+      "name": "innitshimin",
+      "syllabics": null,
+      "alt_spellings": [
+        "ińnitshimin"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcffd016-4e9d-11e1-b63b-001fe2189039",
+      "speaker": "VA & SB dec 2007;  SM juin 2009; 4L fev 2008; AMA dec 2010; Clément 1990:97 (ignore); NM-YM mai 2011",
+      "scientific_match": null,
+      "definition_fr": "une gadelle rouge, le fruit du gadellier glanduleux",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun animate or inanimate",
+      "uuid": "dcffd016-4e9d-11e1-b63b-001fe2189039"
+    }
+  ],
+  "rock tripe (lichen belonging to <i>umbilicaria</i> genus": [
+    {
+      "english_gloss": "rock tripe (lichen belonging to <i>Umbilicaria</i> genus",
+      "name": "uakunapishkuat",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Nenu uet ishinikatakaniht « uakunapishkuat », miam ashini uakunima tshipa itenitakushuat.",
+      "example_translation": "The reason they are called “uakunapishkuat” is because they are like a rock's eggs.",
+      "audio_url": "https://dictionary-api.innu-aimun.ca/audio/east/EST_uakunapishkuat_plusieurs_sortes_de_lichen_qui_pousse_sur_les_roches_JM.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de00c550-4e9d-11e1-b02c-001fe2189039",
+      "speaker": "LITP 14-A1; Malec et al. 1982:62; Clément 1990:105; TAB-JBB juin 2011",
+      "scientific_match": null,
+      "definition_fr": "la tripe de roche (lichen appartenant au genre <i>Umbilicaria</i>)",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de00c550-4e9d-11e1-b02c-001fe2189039"
+    }
+  ],
+  "root of goldthread plant": [
+    {
+      "english_gloss": "root of goldthread plant",
+      "name": "uishakashkamikush",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de15d3f7-4e9d-11e1-851d-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Coptis groenlandica",
+      "definition_fr": "une racine de savoyane",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de15d3f7-4e9d-11e1-851d-001fe2189039"
+    },
+    {
+      "english_gloss": "root of goldthread plant",
+      "name": "uishakashkamikᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Nika munain uishakashkamikua, nui natukunaputshen.",
+      "example_translation": "I am going to dig up goldthread roots, I want to prepare a medicinal tea.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de15d3f6-4e9d-11e1-bad9-001fe2189039",
+      "speaker": "Clément 1990:107; TAB nov 2008",
+      "scientific_match": "Coptis groenlandica",
+      "definition_fr": "une racine de savoyane",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de15d3f6-4e9d-11e1-bad9-001fe2189039"
+    },
+    {
+      "english_gloss": "root of goldthread plant",
+      "name": "uishaushkamikush",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de175a8f-4e9d-11e1-8427-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Coptis groenlandica",
+      "definition_fr": "une racine de savoyane",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de175a8f-4e9d-11e1-8427-001fe2189039"
+    }
+  ],
+  "rotted (fallen) tree": [
+    {
+      "english_gloss": "rotted (fallen) tree",
+      "name": "uissitakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Nititsheuenau uissitakᵘ ka-tshipashkushinua pakatakan-meshkanat.",
+      "example_translation": "I moved a rotten tree that was lying on the ground blocking the portage path.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de18e131-4e9d-11e1-b367-001fe2189039",
+      "speaker": "4L mai 2008",
+      "scientific_match": null,
+      "definition_fr": "un arbre pourri (qui est tombé)",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de18e131-4e9d-11e1-b367-001fe2189039"
+    }
+  ],
+  "rotted tree reduced to shreds": [
+    {
+      "english_gloss": "rotted tree reduced to shreds",
+      "name": "nanitshitakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd5e6ad8-4e9d-11e1-8d64-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre pourri décomposé en matière fibreuse",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd5e6ad8-4e9d-11e1-8d64-001fe2189039"
+    }
+  ],
+  "rotted tree where the jay makes its nest": [
+    {
+      "english_gloss": "rotted tree where the jay makes its nest",
+      "name": "uishkatshanitakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d199014f-6446-11e2-8b2c-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre pourri où le geai fait son nid",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "d199014f-6446-11e2-8b2c-60d819aca6eb"
+    }
+  ],
+  "seaweed, kelp": [
+    {
+      "english_gloss": "seaweed, kelp",
+      "name": "shashapin",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Etien shashapina ekunauat utashatshema tshetshi eka nipiniti.",
+      "example_translation": "It is with seaweed that Steven covers his lobster so that they will not die.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/ddba4678-4e9d-11e1-b1f7-001fe2189039",
+      "speaker": "YM oct 2011",
+      "scientific_match": null,
+      "definition_fr": "une algue marine, du varech",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "ddba4678-4e9d-11e1-b1f7-001fe2189039"
+    }
+  ],
+  "serviceberry, chuckley pear, juneberry": [
+    {
+      "english_gloss": "serviceberry, chuckley pear, juneberry",
+      "name": "atumin",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcf63329-4e9d-11e1-82b4-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une petite poire, le fruit de l'amélanchier",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dcf63329-4e9d-11e1-82b4-001fe2189039"
+    }
+  ],
+  "skunk currant": [
+    {
+      "english_gloss": "skunk currant",
+      "name": "minitshimin",
+      "syllabics": null,
+      "alt_spellings": [
+        "mińitshimin"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd431aa2-4e9d-11e1-983c-001fe2189039",
+      "speaker": "4L Fev 2008",
+      "scientific_match": null,
+      "definition_fr": "une gadelle rouge, le fruit du gadellier glanduleux",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd431aa2-4e9d-11e1-983c-001fe2189039"
+    }
+  ],
+  "snowshoe frame; birch used for making snowshoes": [
+    {
+      "english_gloss": "snowshoe frame; birch used for making snowshoes",
+      "name": "ashamashkᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Anikashanitiss pashaueu utashamashkua tshe apatshiat pipunniti.",
+      "example_translation": "Little Alexander cuts the wood to make himself the snowshoe frames that he will use next winter.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dce961e5-4e9d-11e1-91ed-001fe2189039",
+      "speaker": "NM aou 2008",
+      "scientific_match": null,
+      "definition_fr": "un cadre de raquette; le bouleau qu'on utilise pour faire des raquettes",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dce961e5-4e9d-11e1-91ed-001fe2189039"
+    }
+  ],
+  "strawberry": [
+    {
+      "english_gloss": "strawberry",
+      "name": "uteiminan",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/uteiminan.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de325caa-4e9d-11e1-8c0b-001fe2189039",
+      "speaker": "TAB mar 2010; Clément 1990:108",
+      "scientific_match": null,
+      "definition_fr": "une fraise",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de325caa-4e9d-11e1-8c0b-001fe2189039"
+    }
+  ],
+  "stunted tree in a marsh or bog": [
+    {
+      "english_gloss": "stunted tree in a marsh or bog",
+      "name": "massekuatikᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd3697b8-4e9d-11e1-baff-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre rabougri dans un marécage ou une tourbière",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd3697b8-4e9d-11e1-baff-001fe2189039"
+    }
+  ],
+  "sugar maple tree": [
+    {
+      "english_gloss": "sugar maple tree",
+      "name": "upueiashkᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de24ef29-4e9d-11e1-a35b-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un érable à sucre",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de24ef29-4e9d-11e1-a35b-001fe2189039"
+    }
+  ],
+  "tamarack, larch": [
+    {
+      "english_gloss": "tamarack, larch",
+      "name": "uatshinakan",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Uatshinakan mishta-minushiu e utapanashkunanut.",
+      "example_translation": "Tamarack is very good for making toboggans.",
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/uatshinakan.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de0902bb-4e9d-11e1-aa39-001fe2189039",
+      "speaker": "MKN aug 2011",
+      "scientific_match": "Larix laricina",
+      "definition_fr": "un mélèze",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de0902bb-4e9d-11e1-aa39-001fe2189039"
+    }
+  ],
+  "tobacco": [
+    {
+      "english_gloss": "tobacco",
+      "name": "tshishtemau",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d188868f-6446-11e2-b5ec-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "du tabac",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun animate",
+      "uuid": "d188868f-6446-11e2-b5ec-60d819aca6eb"
+    }
+  ],
+  "tree": [
+    {
+      "english_gloss": "tree",
+      "name": "mishtikᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/mishtikw.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd4a1f83-4e9d-11e1-b1d3-001fe2189039",
+      "speaker": "AMA mai 2010; MKN fev 2011",
+      "scientific_match": null,
+      "definition_fr": "un arbre",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd4a1f83-4e9d-11e1-b1d3-001fe2189039"
+    }
+  ],
+  "tree caught underwater": [
+    {
+      "english_gloss": "tree caught underwater",
+      "name": "atamipeku-mishtikᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Atamipeku-mishtikᵘ mussipanu, tshekat nipishtauau.",
+      "example_translation": "A tree, caught at the bottom of the lake, resurfaced, I almost hit it.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcf289ac-4e9d-11e1-b133-001fe2189039",
+      "speaker": "NM aou 2008; 4L jan 2009",
+      "scientific_match": null,
+      "definition_fr": "un arbre pris au fond de l'eau",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dcf289ac-4e9d-11e1-b133-001fe2189039"
+    }
+  ],
+  "tree rotted away into small cubes": [
+    {
+      "english_gloss": "tree rotted away into small cubes",
+      "name": "kashkashkatshitakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd152d29-4e9d-11e1-9afc-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre pourri réduit en petits cubes",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd152d29-4e9d-11e1-9afc-001fe2189039"
+    }
+  ],
+  "tree stripped of bark by a bear (in order to eat inner bark)": [
+    {
+      "english_gloss": "tree stripped of bark by a bear (in order to eat inner bark)",
+      "name": "mishtashinashkᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd49f873-4e9d-11e1-88a2-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre écorcé par un ours (pour en manger l'aubier)",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd49f873-4e9d-11e1-88a2-001fe2189039"
+    }
+  ],
+  "tree used for making a paddle or an oar": [
+    {
+      "english_gloss": "tree used for making a paddle or an oar",
+      "name": "apuiatikᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dce85073-4e9d-11e1-b735-001fe2189039",
+      "speaker": "TAB-JBB nov 2011; MKN dec 2011",
+      "scientific_match": null,
+      "definition_fr": "un arbre qui sert à fabriquer un aviron ou une rame",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dce85073-4e9d-11e1-b735-001fe2189039"
+    }
+  ],
+  "tree washed up on the shore": [
+    {
+      "english_gloss": "tree washed up on the shore",
+      "name": "akauanissitakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcd8c01a-4e9d-11e1-afa4-001fe2189039",
+      "speaker": "4L juin 2009",
+      "scientific_match": null,
+      "definition_fr": "un arbre échoué sur la rive",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dcd8c01a-4e9d-11e1-afa4-001fe2189039"
+    }
+  ],
+  "tree where a caribou or moose rubbed its antlers (from which tatters of velvet hang)": [
+    {
+      "english_gloss": "tree where a caribou or moose rubbed its antlers (from which tatters of velvet hang)",
+      "name": "nimitaitsheuashkᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd71cbc2-4e9d-11e1-a554-001fe2189039",
+      "speaker": "NM aou 2008",
+      "scientific_match": null,
+      "definition_fr": "un arbre où un caribou ou un orignal a frotté ses bois (d'où pendent des lambeaux de velours)",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd71cbc2-4e9d-11e1-a554-001fe2189039"
+    }
+  ],
+  "tree which makes noise when rubbing against another in the wind": [
+    {
+      "english_gloss": "tree which makes noise when rubbing against another in the wind",
+      "name": "tshishipashkᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/ddf1aabd-4e9d-11e1-b391-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre qui produit des bruits en frottant contre un autre au vent",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "ddf1aabd-4e9d-11e1-b391-001fe2189039"
+    }
+  ],
+  "tree with bark removed by a moose": [
+    {
+      "english_gloss": "tree with bark removed by a moose",
+      "name": "uashatueu-mush",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de05804c-4e9d-11e1-9a17-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre écorcé par un orignal",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de05804c-4e9d-11e1-9a17-001fe2189039"
+    }
+  ],
+  "tree with bark removed by porcupine": [
+    {
+      "english_gloss": "tree with bark removed by porcupine",
+      "name": "uashatueiakᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de058049-4e9d-11e1-89e4-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre écorcé par un porc-épic",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de058049-4e9d-11e1-89e4-001fe2189039"
+    },
+    {
+      "english_gloss": "tree with bark removed by porcupine",
+      "name": "uashatueu",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/d18ea113-6446-11e2-b1c2-60d819aca6eb",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un arbre écorcé par un porc-épic",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate or inanimate",
+      "uuid": "d18ea113-6446-11e2-b1c2-60d819aca6eb"
+    }
+  ],
+  "tuft of hanging tree moss, ‘old man's beard', bearded usnea": [
+    {
+      "english_gloss": "tuft of hanging tree moss, ‘old man's beard', bearded usnea",
+      "name": "minapakun",
+      "syllabics": null,
+      "alt_spellings": [
+        "mińapakun"
+      ],
+      "literal_meaning": null,
+      "example_sentence": "Eni minapakuna kuetuatshet.",
+      "example_translation": "Ely lights the fire with tufts of bearded usnea.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd400de5-4e9d-11e1-b444-001fe2189039",
+      "speaker": "AMA jan 2010; TAB oct 2010; MKN fev 2011",
+      "scientific_match": "Usnea barbata",
+      "definition_fr": "une touffe d'usnée barbue",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun animate or inanimate",
+      "uuid": "dd400de5-4e9d-11e1-b444-001fe2189039"
+    }
+  ],
+  "type of birch (not identified)": [
+    {
+      "english_gloss": "type of birch (not identified)",
+      "name": "uinn",
+      "syllabics": null,
+      "alt_spellings": [
+        "uińn"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de13ff37-4e9d-11e1-9f1f-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une sorte de bouleau (non identifiée)",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de13ff37-4e9d-11e1-9f1f-001fe2189039"
+    }
+  ],
+  "type of flower (starflower?)": [
+    {
+      "english_gloss": "type of flower (starflower?)",
+      "name": "uapushishkatiapi",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de0495e8-4e9d-11e1-96d7-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une sorte de fleur (trientale boréale ?)",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de0495e8-4e9d-11e1-96d7-001fe2189039"
+    }
+  ],
+  "type of herbaceous plant (not identified)": [
+    {
+      "english_gloss": "type of herbaceous plant (not identified)",
+      "name": "matshi-mashkushu",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd3b52be-4e9d-11e1-8b50-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une sorte de plante herbacée (non identifiée)",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd3b52be-4e9d-11e1-8b50-001fe2189039"
+    },
+    {
+      "english_gloss": "type of herbaceous plant (not identified)",
+      "name": "uipitakashkᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de155ec0-4e9d-11e1-ab91-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une sorte de plante herbacée (non identifiée)",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de155ec0-4e9d-11e1-ab91-001fe2189039"
+    }
+  ],
+  "type of non-edible berry (not identified)": [
+    {
+      "english_gloss": "type of non-edible berry (not identified)",
+      "name": "manitushimin",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd342696-4e9d-11e1-90a6-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une sorte de petit fruit non comestible (non identifiée)",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd342696-4e9d-11e1-90a6-001fe2189039"
+    }
+  ],
+  "type of plant (common valerian?)": [
+    {
+      "english_gloss": "type of plant (common valerian?)",
+      "name": "nanimissiushkatiapi",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd5d596c-4e9d-11e1-973f-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une sorte de plante (valériane officinale ?)",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dd5d596c-4e9d-11e1-973f-001fe2189039"
+    }
+  ],
+  "type of plant with white flowers (not identified)": [
+    {
+      "english_gloss": "type of plant with white flowers (not identified)",
+      "name": "utshashumeku-uapikun",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de35b80b-4e9d-11e1-a9b3-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une sorte de plante à fleurs blanches (non identifiée)",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de35b80b-4e9d-11e1-a9b3-001fe2189039"
+    }
+  ],
+  "type of tree (not identified)": [
+    {
+      "english_gloss": "type of tree (not identified)",
+      "name": "ashinamishi",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dcea9a6a-4e9d-11e1-9561-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "une sorte d'arbre (non identifiée)",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dcea9a6a-4e9d-11e1-9561-001fe2189039"
+    }
+  ],
+  "water lily root (eaten by beaver)": [
+    {
+      "english_gloss": "water lily root (eaten by beaver)",
+      "name": "ushkatamui",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Amishkᵘ mishta-uitshipueu ushkatamuia.",
+      "example_translation": "The beaver likes to eat water lily roots a lot.",
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de295bf9-4e9d-11e1-9e56-001fe2189039",
+      "speaker": "ICEM nd",
+      "scientific_match": null,
+      "definition_fr": "le rhizome de nénufar (mangé par les castors)",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de295bf9-4e9d-11e1-9e56-001fe2189039"
+    }
+  ],
+  "waterweeds": [
+    {
+      "english_gloss": "waterweeds",
+      "name": "utshashku-mashkushu",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de3590f9-4e9d-11e1-8e08-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "le foin d'eau, une herbe d'eau",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de3590f9-4e9d-11e1-8e08-001fe2189039"
+    }
+  ],
+  "white spruce": [
+    {
+      "english_gloss": "white spruce",
+      "name": "minaikᵘ",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": "Nasht menushit minaikᵘ iapatshiakanit ush etutakaniti, nasht eka uetikuanut.",
+      "example_translation": "When a canoe is made, people use a white spruce that is perfect, that has no knots.",
+      "audio_url": "https://dictionary-api.innu-aimun.ca/snd/central/minaikw_2.mp3",
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd400db6-4e9d-11e1-a022-001fe2189039",
+      "speaker": "AMA nov 22 2009",
+      "scientific_match": "Picea glauca",
+      "definition_fr": "une épinette blanche",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "dd400db6-4e9d-11e1-a022-001fe2189039"
+    }
+  ],
+  "wild lily-of-the-valley berry": [
+    {
+      "english_gloss": "wild lily-of-the-valley berry",
+      "name": "anikutshashimin",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dce1e7d2-4e9d-11e1-93c6-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "le fruit du maïanthème du Canada",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dce1e7d2-4e9d-11e1-93c6-001fe2189039"
+    }
+  ],
+  "wild lily-of-the-valley plant, canada mayflower": [
+    {
+      "english_gloss": "wild lily-of-the-valley plant, Canada mayflower",
+      "name": "anikutshashiminakashi",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dce1e7d3-4e9d-11e1-aeeb-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Maianthemum canadense",
+      "definition_fr": "un maïanthème du Canada",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "dce1e7d3-4e9d-11e1-aeeb-001fe2189039"
+    }
+  ],
+  "wild sarsaparilla": [
+    {
+      "english_gloss": "wild sarsaparilla",
+      "name": "uapushiminakashi",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de0495e6-4e9d-11e1-b670-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Aralia nudicaulis",
+      "definition_fr": "la salsepareille",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de0495e6-4e9d-11e1-b670-001fe2189039"
+    }
+  ],
+  "wild sarsaparilla berry": [
+    {
+      "english_gloss": "wild sarsaparilla berry",
+      "name": "uapushimin",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de0495e5-4e9d-11e1-b4c3-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "le fruit de la salsepareille",
+      "themes": [
+        "Berries",
+        "Berry names"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "de0495e5-4e9d-11e1-b4c3-001fe2189039"
+    }
+  ],
+  "yarrow plant": [
+    {
+      "english_gloss": "yarrow plant",
+      "name": "kauitapuepanikushit",
+      "syllabics": null,
+      "alt_spellings": [
+        "kauitapuepańikushit"
+      ],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/dd1ec9c1-4e9d-11e1-a8da-001fe2189039",
+      "speaker": "",
+      "scientific_match": "Achillea millefolium",
+      "definition_fr": "l'herbe à dinde, l'achillée millefeuille",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun, inanimate, participle Nominalization",
+      "uuid": "dd1ec9c1-4e9d-11e1-a8da-001fe2189039"
+    },
+    {
+      "english_gloss": "yarrow plant",
+      "name": "tshishiteu-nipisha",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/ddf3f413-4e9d-11e1-bcbb-001fe2189039",
+      "speaker": "Malec et al. 1982:56",
+      "scientific_match": "Achillea millefolium",
+      "definition_fr": "l'herbe à dinde, l'achillée millefeuille",
+      "themes": [
+        "Plants"
+      ],
+      "pos": "Noun inanimate",
+      "uuid": "ddf3f413-4e9d-11e1-bcbb-001fe2189039"
+    }
+  ],
+  "young birch": [
+    {
+      "english_gloss": "young birch",
+      "name": "ushkuass",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de29f831-4e9d-11e1-893e-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un jeune bouleau",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de29f831-4e9d-11e1-893e-001fe2189039"
+    }
+  ],
+  "young larch, tamarack tree": [
+    {
+      "english_gloss": "young larch, tamarack tree",
+      "name": "uatshinakaniss",
+      "syllabics": null,
+      "alt_spellings": [],
+      "literal_meaning": null,
+      "example_sentence": null,
+      "example_translation": null,
+      "audio_url": null,
+      "source_url": "https://dictionary.innu-aimun.ca/Words/de0929c2-4e9d-11e1-9288-001fe2189039",
+      "speaker": "",
+      "scientific_match": null,
+      "definition_fr": "un jeune mélèze",
+      "themes": [
+        "Tree names"
+      ],
+      "pos": "Noun animate",
+      "uuid": "de0929c2-4e9d-11e1-9288-001fe2189039"
+    }
+  ]
+}
