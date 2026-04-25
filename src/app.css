@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-50:  #f0f5f1;
+  --color-forest-100: #d9e6dc;
+  --color-forest-300: #8aaf95;
+  --color-forest-500: #4a7559;
+  --color-forest-700: #2d4d38;
+  --color-forest-900: #1a2e21;
+
+  --color-leaf-300: #d4e09b;
+  --color-leaf-500: #a4c639;
+  --color-berry-500: #c84a4a;
+  --color-amber-glow: #e8a838;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }
+
+img { content-visibility: auto; }
+
+.prose-fr h3, .prose-en h3 { font-weight: 600; margin-top: 1rem; }
+.prose-fr ul, .prose-en ul { list-style: disc; padding-left: 1.25rem; margin: 0.5rem 0; }
+.prose-fr p, .prose-en p { margin: 0.5rem 0; line-height: 1.6; }
+.prose-fr code, .prose-en code { background: rgb(244 244 245); padding: 1px 4px; border-radius: 3px; font-size: 0.9em; }
+.prose-fr pre, .prose-en pre { background: rgb(28 25 23); color: rgb(245 245 244); padding: 0.75rem; border-radius: 6px; overflow-x: auto; font-size: 0.85em; }
+.prose-fr table, .prose-en table { border-collapse: collapse; margin: 0.75rem 0; width: 100%; }
+.prose-fr td, .prose-fr th, .prose-en td, .prose-en th { border: 1px solid rgb(214 211 209); padding: 4px 8px; }
+.prose-fr th, .prose-en th { background: rgb(245 245 244); }
