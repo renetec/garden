@@ -69,3 +69,18 @@ export function toxicityBadge(value) {
   const key = value.toLowerCase().split(/[\s-]/)[0];
   return TOXICITY_BADGE[key] || { fr: value, en: value, color: 'bg-stone-100 text-stone-700' };
 }
+
+export const CONSERVATION_BADGES = {
+  'Espèces menacées':    { fr: 'Menacée',    en: 'Threatened',  color: 'bg-red-200 text-red-900',       icon: '🔴' },
+  'Espèces vulnérables': { fr: 'Vulnérable', en: 'Vulnerable',  color: 'bg-orange-200 text-orange-900', icon: '🟠' },
+  'susceptibles':        { fr: 'Susceptible', en: 'Susceptible', color: 'bg-yellow-100 text-yellow-800', icon: '🟡' },
+  'Plantes vasculaires': { fr: 'Surveillée', en: 'Watched',     color: 'bg-yellow-100 text-yellow-800', icon: '🟡' },
+};
+
+export function conservationBadge(cdpnq) {
+  if (!cdpnq) return null;
+  for (const [key, info] of Object.entries(CONSERVATION_BADGES)) {
+    if (cdpnq.toLowerCase().includes(key.toLowerCase())) return info;
+  }
+  return { fr: cdpnq, en: cdpnq, color: 'bg-yellow-100 text-yellow-800', icon: '🟡' };
+}

@@ -11,7 +11,9 @@
     "build-db": "node scripts/build-db.mjs",
     "download-photos": "node scripts/download-photos.mjs",
     "download-garden-photos": "node scripts/download-garden-photos.mjs",
-    "pipeline": "npm run parse && npm run parse-recipes && npm run parse-traditions && npm run parse-garden && npm run build-db && npm run download-photos && npm run download-garden-photos && npm run sync-static",
+    "merge-scrapes": "node scripts/merge-scrapes.mjs",
+    "backfill-photos": "node scripts/backfill-photos.mjs",
+    "pipeline": "npm run parse && npm run parse-recipes && npm run parse-traditions && npm run parse-garden && npm run build-db && npm run merge-scrapes && npm run backfill-photos && npm run download-photos && npm run download-garden-photos && npm run sync-static",
     "sync-static": "node scripts/sync-static.mjs",
     "stats": "node scripts/stats.mjs",
     "dev": "vite dev --host",
@@ -25,6 +27,7 @@
     "sql.js": "^1.13.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.59.1",
     "@sveltejs/adapter-static": "^3.0.6",
     "@sveltejs/kit": "^2.8.0",
     "@sveltejs/vite-plugin-svelte": "^4.0.0",

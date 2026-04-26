@@ -81,7 +81,12 @@ function createSchema(db) {
       cautions_fr TEXT,
       cautions_en TEXT,
       confusions_fr TEXT,
-      confusions_en TEXT
+      confusions_en TEXT,
+      conservation_status TEXT,
+      cdpnq_category TEXT,
+      vascan_qc_status TEXT,
+      inat_taxon_id INTEGER,
+      peak_months TEXT
     );
 
     CREATE TABLE habitats (
@@ -146,6 +151,59 @@ function createSchema(db) {
     CREATE INDEX idx_uses_species ON uses(species_id);
     CREATE INDEX idx_uses_category ON uses(category);
     CREATE INDEX idx_photos_species ON photos(species_id);
+
+    CREATE TABLE pfaf_data (
+      species_slug TEXT PRIMARY KEY,
+      common_name TEXT,
+      family TEXT,
+      edibility_rating INTEGER,
+      medicinal_rating INTEGER,
+      habit TEXT,
+      range TEXT,
+      known_hazards TEXT,
+      edible_uses TEXT,
+      edible_parts TEXT,
+      medicinal_uses TEXT,
+      other_uses TEXT,
+      cultivation_details TEXT
+    );
+    CREATE INDEX idx_pfaf_edibility ON pfaf_data(edibility_rating);
+    CREATE INDEX idx_pfaf_medicinal ON pfaf_data(medicinal_rating);
+
+    CREATE TABLE indigenous_name (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      species_slug TEXT NOT NULL,
+      language TEXT NOT NULL,
+      name TEXT NOT NULL,
+      literal_meaning TEXT,
+      audio_url TEXT,
+      speaker TEXT,
+      source_url TEXT,
+      source_citation TEXT,
+      english_gloss TEXT
+    );
+    CREATE INDEX idx_indig_name_species ON indigenous_name(species_slug);
+    CREATE INDEX idx_indig_name_lang ON indigenous_name(language);
+
+    CREATE TABLE marie_victorin (
+      species_slug TEXT PRIMARY KEY,
+      scientific_name_mv TEXT,
+      common_name_qc TEXT,
+      description_paragraph TEXT,
+      habitat_paragraph TEXT,
+      elder_or_folk_notes TEXT,
+      regional_variants TEXT,
+      page INTEGER
+    );
+
+    CREATE TABLE wikipedia_section (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      species_slug TEXT NOT NULL,
+      lang TEXT NOT NULL,
+      section_key TEXT NOT NULL,
+      content TEXT NOT NULL
+    );
+    CREATE INDEX idx_wiki_section_species ON wikipedia_section(species_slug);
 
     CREATE TABLE recipe (
       id INTEGER PRIMARY KEY AUTOINCREMENT,

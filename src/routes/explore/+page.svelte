@@ -3,7 +3,7 @@
   import { lang, t } from '$lib/lang.svelte.js';
   import { searchMunicipality } from '$lib/locations.js';
   import { fetchSpeciesCounts, inatObservationsUrl } from '$lib/inat.js';
-  import { getSlugsByScientific } from '$lib/db.js';
+  import { getNamesByScientific } from '$lib/db.js';
   import { TYPES } from '$lib/labels.js';
 
   let query = $state('');
@@ -11,7 +11,7 @@
   let selected = $state(null);
   let loading = $state(false);
   let species = $state([]);
-  let knownSlugs = $state({});
+  let knownNames = $state({});
   let typeFilter = $state(null);
   let error = $state(null);
 
@@ -42,9 +42,9 @@
         nelat: muni.bbox_max_lat,
         nelng: muni.bbox_max_lon,
       };
-      const list = await fetchSpeciesCounts(bbox, { perPage: 200 });
+      const list = await fetchSpeciesCounts(bbox, { perPage: 200, locale: lang.value });
       species = list;
-      knownSlugs = await getSlugsByScientific(list.map((s) => s.scientific));
+      knownNames = await getNamesByScientific(list.map((s) => s.scientific));
     } catch (err) {
       console.error(err);
       error = err.message || String(err);
@@ -141,9 +141,15 @@
     </p>
     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
       {#each filtered as sp (sp.taxon_id)}
-        {@const slug = knownSlugs[sp.scientific?.toLowerCase()]}
+        {@const known = knownNames[sp.scientific?.toLowerCase()]}
+        {@const slug = known?.slug}
         {@const href = slug ? `/species/${slug}` : `https://www.inaturalist.org/taxa/${sp.taxon_id}`}
         {@const external = !slug}
+        {@const localFr = known?.nom_fr}
+        {@const localEn = known?.name_en}
+        {@const displayName = lang.value === 'en'
+          ? (localEn || sp.common || localFr || sp.scientific)
+          : (localFr || sp.common || localEn || sp.scientific)}
         <a
           href={href}
           target={external ? '_blank' : undefined}
@@ -167,7 +173,7 @@
           </div>
           <div class="p-3">
             <p class="font-medium text-sm leading-tight">
-              {sp.common || sp.scientific}
+              {displayName}
             </p>
             <p class="text-xs text-stone-500 italic mt-0.5 leading-tight">{sp.scientific}</p>
           </div>

@@ -30,7 +30,8 @@ function rows(stmt) {
 export async function listSpecies({ type = null, search = null } = {}) {
   const db = await getDb();
   let sql = `
-    SELECT s.id, s.slug, s.nom_fr, s.name_en, s.scientific, s.family, s.type, s.toxicite, s.photo_main
+    SELECT s.id, s.slug, s.nom_fr, s.name_en, s.scientific, s.family, s.type, s.toxicite, s.photo_main,
+           (SELECT GROUP_CONCAT(name, ' · ') FROM indigenous_name WHERE species_slug = s.slug) AS indigenous_names
     FROM species s
   `;
   const params = {};
@@ -46,7 +47,7 @@ export async function listSpecies({ type = null, search = null } = {}) {
     params.$search = search.trim() + '*';
   }
   if (conds.length) sql += ' WHERE ' + conds.join(' AND ');
-  sql += ' ORDER BY s.nom_fr COLLATE NOCASE';
+  sql += ` ORDER BY COALESCE(NULLIF(s.nom_fr, ''), s.name_en, s.scientific) COLLATE NOCASE`;
 
   const stmt = db.prepare(sql);
   stmt.bind(params);
@@ -296,6 +297,73 @@ export async function getSlugsByScientific(scientifics) {
     const r = stmt.getAsObject();
     out[r.scientific.toLowerCase()] = r.slug;
   }
+  stmt.free();
+  return out;
+}
+
+export async function getNamesByScientific(scientifics) {
+  // Returns map { scientificLower: { slug, nom_fr, name_en } } for known species.
+  if (!scientifics?.length) return {};
+  const db = await getDb();
+  const placeholders = scientifics.map(() => '?').join(',');
+  const stmt = db.prepare(`
+    SELECT slug, scientific, nom_fr, name_en FROM species
+    WHERE LOWER(scientific) IN (${placeholders})
+  `);
+  stmt.bind(scientifics.map((s) => s.toLowerCase()));
+  const out = {};
+  while (stmt.step()) {
+    const r = stmt.getAsObject();
+    out[r.scientific.toLowerCase()] = { slug: r.slug, nom_fr: r.nom_fr, name_en: r.name_en };
+  }
+  stmt.free();
+  return out;
+}
+
+export async function pfafForSpecies(slug) {
+  const db = await getDb();
+  const stmt = db.prepare('SELECT * FROM pfaf_data WHERE species_slug = $slug');
+  stmt.bind({ $slug: slug });
+  const out = [];
+  while (stmt.step()) out.push(stmt.getAsObject());
+  stmt.free();
+  return out[0] || null;
+}
+
+export async function indigenousNamesForSpecies(slug) {
+  const db = await getDb();
+  const stmt = db.prepare(`
+    SELECT language, name, literal_meaning, audio_url, speaker, source_url, source_citation, english_gloss
+    FROM indigenous_name WHERE species_slug = $slug
+    ORDER BY language, name
+  `);
+  stmt.bind({ $slug: slug });
+  const out = [];
+  while (stmt.step()) out.push(stmt.getAsObject());
+  stmt.free();
+  return out;
+}
+
+export async function marieVictorinForSpecies(slug) {
+  const db = await getDb();
+  const stmt = db.prepare('SELECT * FROM marie_victorin WHERE species_slug = $slug');
+  stmt.bind({ $slug: slug });
+  const out = [];
+  while (stmt.step()) out.push(stmt.getAsObject());
+  stmt.free();
+  return out[0] || null;
+}
+
+export async function wikipediaSectionsForSpecies(slug) {
+  const db = await getDb();
+  const stmt = db.prepare(`
+    SELECT lang, section_key, content
+    FROM wikipedia_section WHERE species_slug = $slug
+    ORDER BY lang, section_key
+  `);
+  stmt.bind({ $slug: slug });
+  const out = [];
+  while (stmt.step()) out.push(stmt.getAsObject());
   stmt.free();
   return out;
 }

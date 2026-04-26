@@ -5,6 +5,29 @@
 
   let { species } = $props();
   let tox = $derived(toxicityBadge(species.toxicite));
+
+  // Build a list of {text, langCode, isPrimary} for each available common name.
+  // - In FR mode: FR comes first (if exists), then EN
+  // - In EN mode: EN first, then FR
+  // - Deduplicate exact matches (Chaga/Chaga case)
+  // - Show language tag only when the entry is not in the user's current language
+  let labels = $derived.by(() => {
+    const fr = (species.nom_fr || '').trim();
+    const en = (species.name_en || '').trim();
+    const order = lang.value === 'en'
+      ? [{ text: en, code: 'en' }, { text: fr, code: 'fr' }]
+      : [{ text: fr, code: 'fr' }, { text: en, code: 'en' }];
+    const out = [];
+    const seen = new Set();
+    for (const o of order) {
+      if (!o.text) continue;
+      const key = o.text.toLowerCase();
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push({ text: o.text, code: o.code, otherLang: o.code !== lang.value });
+    }
+    return out;
+  });
 </script>
 
 <a href="/species/{species.slug}" class="group block bg-white rounded-lg shadow-sm hover:shadow-md transition overflow-hidden border border-stone-200">
@@ -30,10 +53,17 @@
       </span>
     {/if}
   </div>
-  <div class="p-3">
-    <p class="font-medium text-sm leading-tight">
-      {lang.value === 'en' ? species.name_en : species.nom_fr}
-    </p>
-    <p class="text-xs text-stone-500 italic mt-0.5 leading-tight">{species.scientific}</p>
+  <div class="p-3 space-y-0.5">
+    {#each labels as l, i}
+      <p class={i === 0 ? 'font-medium text-sm leading-tight' : 'text-xs text-stone-700 leading-tight'}>
+        {#if l.otherLang}
+          <span class="text-[10px] uppercase tracking-wide text-stone-400 mr-1">{l.code}</span>
+        {/if}{l.text}
+      </p>
+    {/each}
+    {#if species.indigenous_names}
+      <p class="text-xs text-amber-800 leading-tight">🪶 {species.indigenous_names}</p>
+    {/if}
+    <p class="text-xs text-stone-500 italic leading-tight pt-0.5">{species.scientific}</p>
   </div>
 </a>

@@ -2,15 +2,25 @@
   import { page } from '$app/state';
   import { browser } from '$app/environment';
   import { lang, t } from '$lib/lang.svelte.js';
-  import { getSpecies, listRecipes } from '$lib/db.js';
-  import { TYPES, USE_ICONS, MONTHS_FR, MONTHS_EN, RECIPE_TYPE_ICONS, toxicityBadge } from '$lib/labels.js';
+  import { getSpecies, listRecipes, traditionsForSpecies, pfafForSpecies, indigenousNamesForSpecies, marieVictorinForSpecies, wikipediaSectionsForSpecies } from '$lib/db.js';
+  import { TYPES, USE_ICONS, MONTHS_FR, MONTHS_EN, RECIPE_TYPE_ICONS, toxicityBadge, conservationBadge } from '$lib/labels.js';
   import { photoSrc } from '$lib/photo.js';
   import SpeciesMap from '$lib/SpeciesMap.svelte';
+  import IndigenousKnowledge from '$lib/IndigenousKnowledge.svelte';
+  import IndigenousNames from '$lib/IndigenousNames.svelte';
+  import PfafData from '$lib/PfafData.svelte';
+  import MarieVictorin from '$lib/MarieVictorin.svelte';
+  import WikipediaSections from '$lib/WikipediaSections.svelte';
 
   let species = $state(null);
   let loading = $state(true);
   let activePhoto = $state(0);
   let speciesRecipes = $state([]);
+  let traditions = $state([]);
+  let pfaf = $state(null);
+  let indigenousNames = $state([]);
+  let marieVictorin = $state(null);
+  let wikiSections = $state([]);
 
   let slug = $derived(page.params.slug);
 
@@ -18,10 +28,28 @@
     if (!browser || !slug) return;
     loading = true;
     speciesRecipes = [];
-    Promise.all([getSpecies(slug), listRecipes({ speciesSlug: slug })])
-      .then(([sp, recs]) => {
+    traditions = [];
+    pfaf = null;
+    indigenousNames = [];
+    marieVictorin = null;
+    wikiSections = [];
+    Promise.all([
+      getSpecies(slug),
+      listRecipes({ speciesSlug: slug }),
+      traditionsForSpecies(slug),
+      pfafForSpecies(slug),
+      indigenousNamesForSpecies(slug),
+      marieVictorinForSpecies(slug),
+      wikipediaSectionsForSpecies(slug),
+    ])
+      .then(([sp, recs, trads, pf, names, mv, wiki]) => {
         species = sp;
         speciesRecipes = recs;
+        traditions = trads;
+        pfaf = pf;
+        indigenousNames = names;
+        marieVictorin = mv;
+        wikiSections = wiki;
         activePhoto = 0;
         loading = false;
       })
@@ -32,6 +60,7 @@
   });
 
   let tox = $derived(species ? toxicityBadge(species.toxicite) : null);
+  let conservation = $derived(species ? conservationBadge(species.cdpnq_category) : null);
   let monthLabels = $derived(lang.value === 'en' ? MONTHS_EN : MONTHS_FR);
 
   // Detect stub placeholder text so we can hide unhelpful "À compléter" sections.
@@ -82,11 +111,24 @@
       </div>
       <p class="text-stone-500 italic mt-1">{species.scientific}</p>
       <p class="text-xs text-stone-400">{t('Famille', 'Family')}: {species.family}</p>
-      {#if tox}
-        <span class="inline-block mt-2 px-2 py-0.5 rounded text-xs {tox.color}">
-          {t('Toxicité', 'Toxicity')}: {lang.value === 'en' ? tox.en : tox.fr}
-        </span>
+      {#if indigenousNames.length > 0}
+        <IndigenousNames
+          names={indigenousNames}
+          fallbackTranslation={lang.value === 'en' ? species.name_en : species.nom_fr}
+        />
       {/if}
+      <div class="flex flex-wrap gap-2 mt-2">
+        {#if tox}
+          <span class="px-2 py-0.5 rounded text-xs {tox.color}">
+            {t('Toxicité', 'Toxicity')}: {lang.value === 'en' ? tox.en : tox.fr}
+          </span>
+        {/if}
+        {#if conservation}
+          <span class="px-2 py-0.5 rounded text-xs font-medium {conservation.color}" title={species.cdpnq_category}>
+            {conservation.icon} {t('Conservation', 'Conservation')}: {lang.value === 'en' ? conservation.en : conservation.fr}
+          </span>
+        {/if}
+      </div>
       {#if isStub}
         <div class="mt-3 px-3 py-2 bg-stone-100 border border-stone-300 rounded text-xs text-stone-600">
           🚧 {t(
@@ -191,6 +233,10 @@
           {/each}
         </ul>
       </section>
+    {/if}
+
+    {#if pfaf}
+      <PfafData data={pfaf} />
     {/if}
 
     {#if visibleUses.length > 0}

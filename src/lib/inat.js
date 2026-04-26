@@ -92,7 +92,7 @@ export async function fetchObservations(scientific, max = 200) {
   return obs;
 }
 
-export async function fetchSpeciesCounts(bbox, { iconic = 'Plantae,Fungi', perPage = 100 } = {}) {
+export async function fetchSpeciesCounts(bbox, { iconic = 'Plantae,Fungi', perPage = 100, locale = 'fr' } = {}) {
   const params = new URLSearchParams({
     nelat: String(bbox.nelat),
     nelng: String(bbox.nelng),
@@ -102,6 +102,7 @@ export async function fetchSpeciesCounts(bbox, { iconic = 'Plantae,Fungi', perPa
     rank: 'species',
     quality_grade: 'research',
     per_page: String(perPage),
+    locale,
   });
   const key = 'inat_sc_' + params.toString();
 
