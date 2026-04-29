@@ -1,0 +1,92 @@
+[
+  {
+    "model": "ASUS ExpertCenter PN53 (Ryzen 7 7735U)",
+    "brand": "ASUS",
+    "source": "canadacomputers.com",
+    "product_url": "https://www.canadacomputers.com/product_info.php?cPath=7_1203_1446_3396&item_id=236528"
+  },
+  {
+    "model": "ASUS ExpertCenter PN64 (Core i5-1240P)",
+    "brand": "ASUS",
+    "source": "canadacomputers.com",
+    "product_url": "https://www.canadacomputers.com/product_info.php?cPath=7_1203_1446_3396&item_id=227095"
+  },
+  {
+    "model": "Intel NUC 13 Pro NUC13ANHi5 (Core i5-1340P)",
+    "brand": "Intel",
+    "source": "newegg.ca",
+    "product_url": "https://www.newegg.ca/intel-rnuc13anhi5000u-nuc-13-pro/p/N82E16856102386"
+  },
+  {
+    "model": "Intel NUC 13 Pro NUC13ANHi7 (Core i7-1360P)",
+    "brand": "Intel",
+    "source": "amazon.ca",
+    "product_url": "https://www.amazon.ca/Intel-NUC13ANHi7-i7-1360P-Processor-Bluetooth/dp/B0BWMYGBH7"
+  },
+  {
+    "model": "MSI Cubi 5 12M (Core i5-1235U)",
+    "brand": "MSI",
+    "source": "canadacomputers.com",
+    "product_url": "https://www.canadacomputers.com/product_info.php?cPath=7_1203_1446_3396&item_id=240722"
+  },
+  {
+    "model": "Gigabyte BRIX GB-BRi5-1240 (Core i5-1240P)",
+    "brand": "Gigabyte",
+    "source": "newegg.ca",
+    "product_url": "https://www.newegg.ca/gigabyte-gb-bri5-1240-brix/p/N82E16856164177"
+  },
+  {
+    "model": "Beelink SEi12 (Core i5-1235U)",
+    "brand": "Beelink",
+    "source": "amazon.ca",
+    "product_url": "https://www.amazon.ca/Beelink-SEi12-i5-1235U-Generation-Processor/dp/B0BKKZ2Q2R"
+  },
+  {
+    "model": "Beelink SER5 (Ryzen 5 5560U)",
+    "brand": "Beelink",
+    "source": "amazon.ca",
+    "product_url": "https://www.amazon.ca/Beelink-SER5-Mini-PC-Computers/dp/B0B1J6J7L3"
+  },
+  {
+    "model": "ASRock Industrial NUC BOX-1220P (Core i3-1220P)",
+    "brand": "ASRock",
+    "source": "newegg.ca",
+    "product_url": "https://www.newegg.ca/asrock-nuc-box-1220p/p/N82E16856158084"
+  },
+  {
+    "model": "Minisforum UM580B (Ryzen 7 5800U)",
+    "brand": "Minisforum",
+    "source": "amazon.ca",
+    "product_url": "https://www.amazon.ca/MINISFORUM-UM580-Windows-Threads-Bluetooth/dp/B0B6R2L97K"
+  },
+  {
+    "model": "Geekom Mini IT12 (Core i5-1240P)",
+    "brand": "Geekom",
+    "source": "amazon.ca",
+    "product_url": "https://www.amazon.ca/GEEKOM-Mini-IT12-i5-1240P-Desktop/dp/B0C8NGYV2F"
+  },
+  {
+    "model": "ASUS NUC 14 Pro (Core Ultra 5 125U)",
+    "brand": "ASUS",
+    "source": "newegg.ca",
+    "product_url": "https://www.newegg.ca/asus-nuc-14-pro-barebone-systems-mini-pc-intel-core-ultra-5-125u-rnuc14rvku50000ui/p/2SW-000N-000B3"
+  },
+  {
+    "model": "Zotac ZBOX edge MI648 (Core i5-1340P)",
+    "brand": "Zotac",
+    "source": "canadacomputers.com",
+    "product_url": "https://www.canadacomputers.com/product_info.php?cPath=7_1203&item_id=253819"
+  },
+  {
+    "model": "MSI Cubi 5 12M (Core i7-1255U)",
+    "brand": "MSI",
+    "source": "newegg.ca",
+    "product_url": "https://www.newegg.ca/msi-cubi-5-12m-060us/p/N82E16856167198"
+  },
+  {
+    "model": "Beelink SER5 Pro (Ryzen 7 5800U)",
+    "brand": "Beelink",
+    "source": "amazon.ca",
+    "product_url": "https://www.amazon.ca/Beelink-SER5-Pro-Desktop-Computer/dp/B0C3CV1YXX"
+  }
+]
