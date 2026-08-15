@@ -1,0 +1,450 @@
+[
+  {
+    "name": "Syndicat de l'enseignement du Lanaudiere (SEL - CSQ)",
+    "description_fr": "Organisation syndicale affiliée à la CSQ qui représente le personnel enseignant de la région de Lanaudière. Elle intervient dans les relations de travail et la défense des conditions de travail du réseau scolaire local.",
+    "sources": [
+      "https://sel.lacsq.org/",
+      "https://fse.lacsq.org/syndicats/syndicat-de-lenseignement-du-lanaudiere/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat de l'enseignement du Saguenay",
+    "description_fr": "Organisation syndicale CSQ qui représente les enseignantes et enseignants de la région du Saguenay. Elle défend les conditions de travail du personnel enseignant du territoire.",
+    "sources": [
+      "https://ses-csq.com/",
+      "https://fse.lacsq.org/syndicats/syndicat-de-lenseignement-du-saguenay/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat de la copropriete TDC - Residentiel",
+    "description_fr": "",
+    "sources": [
+      "https://www.pagesjaunes.ca/bus/Quebec/Montreal/Syndicat-De-La-Copropriete-Tdc-Residentiel/101279125.html",
+      "https://www.coproprietairesquebec.org/condoreseau/trouver-un-syndicat/"
+    ],
+    "confidence": "low",
+    "error": "Identité publique trop incertaine pour rédiger une description fiable."
+  },
+  {
+    "name": "Syndicat de la fonction publique et parapublique du Quebec",
+    "description_fr": "Grand syndicat québécois de la fonction publique et parapublique. Il représente des travailleuses et travailleurs du secteur public et parapublic partout au Québec.",
+    "sources": [
+      "https://www.sfpq.qc.ca/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat de la fonction publique et parapublique du Quebec inc.",
+    "description_fr": "Grand syndicat québécois de la fonction publique et parapublique. Il représente des travailleuses et travailleurs du secteur public et parapublic partout au Québec.",
+    "sources": [
+      "https://www.sfpq.qc.ca/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat de professionnelles et professionnels du Gouvernement du Quebec",
+    "description_fr": "Syndicat professionnel qui représente des spécialistes et professionnels du gouvernement du Québec. Le SPGQ dit regrouper aussi des membres de la fonction publique, de la santé, de l'éducation et de sociétés d'État.",
+    "sources": [
+      "https://spgq.qc.ca/",
+      "https://spgq.qc.ca/le-spgq/mission-et-histoire/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des Cols bleus regroupes de Montreal Section locale 301",
+    "description_fr": "Section locale 301 du SCFP qui représente les cols bleus de Montréal. Elle agit dans le secteur municipal et les relations de travail avec la Ville de Montréal.",
+    "sources": [
+      "https://www.scfp301.qc.ca/",
+      "https://scfp.qc.ca/changement-de-garde-au-syndicat-des-cols-bleus-regroupes-de-montreal/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des Employe(e)s du Centre de Recherche CHU Ste-Justine (SECR)",
+    "description_fr": "Syndicat des employé.e.s du centre de recherche du CHU Sainte-Justine. Il regroupe le personnel de recherche affilié à l'AFPC.",
+    "sources": [
+      "https://secr-afpc.ca/",
+      "https://www.chusj.org/fr/Professionnels-de-la-sante/Portail-RH/Menu/Syndicats-du-chu-sainte-justine"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des Enseignants et Enseignantes du Cegep Montmorency",
+    "description_fr": "Syndicat des enseignantes et enseignants du Cégep Montmorency. Il représente le corps enseignant du collège lavallois et ses conditions de travail.",
+    "sources": [
+      "https://seecm.org/",
+      "https://www.cmontmorency.qc.ca/greve-du-personnel-de-soutien-personnel-enseignant-et-personnel-professionnel/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des Metallos",
+    "description_fr": "Syndicat des Métallos, grande organisation syndicale du secteur privé au Québec. Il regroupe des sections locales dans plusieurs industries, notamment la métallurgie et les mines.",
+    "sources": [
+      "https://www.metallos.org/",
+      "https://metallos.ca/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des Metallos. Section locale 9996",
+    "description_fr": "",
+    "sources": [
+      "https://metallos9996.com/"
+    ],
+    "confidence": "low",
+    "error": "Section locale numérotée sans secteur public confirmé dans les sources consultées."
+  },
+  {
+    "name": "Syndicat des Metallos. section locale 5778",
+    "description_fr": "Section locale 5778 du Syndicat des Métallos à Fermont. Elle regroupe des membres de la région minière et agit comme section locale du syndicat.",
+    "sources": [
+      "https://www.metallos5778.ca/",
+      "https://www.facebook.com/SyndicatDesMetallos/posts/la-section-locale-5778-des-m%C3%A9tallos-%C3%A0-fermont-a-d%C3%A9voil%C3%A9-hier-un-monument-en-m%C3%A9mo/3362637253817828/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Syndicat des Metallos. section locale 6869",
+    "description_fr": "Section locale 6869 du Syndicat des Métallos à Port-Cartier. Les sources consultées la rattachent au réseau local des Métallos sur la Côte-Nord.",
+    "sources": [
+      "https://www.facebook.com/Metallos6869/",
+      "https://www.newswire.ca/fr/news-releases/negociation-chez-rio-tinto-fer-et-titane-les-deux-unites-du-syndicat-rejettent-la-derniere-offre-patronale-880531114.html"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Syndicat des Metallos. section locale 7065",
+    "description_fr": "Section locale 7065 du Syndicat des Métallos à Sept-Îles. Elle fait partie du réseau des sections locales des Métallos sur la Côte-Nord.",
+    "sources": [
+      "https://www.facebook.com/syndicatdesmetallossl7065/",
+      "https://www.metallos.org/notre-syndicat/sections-locales/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Syndicat des Metallos. section locale 7625",
+    "description_fr": "Section locale 7625 du Syndicat des Métallos à Montréal. C'est une section locale composée qui rassemble des membres de plusieurs unités de travail.",
+    "sources": [
+      "https://www.yellowpages.ca/bus/Quebec/Montreal/Syndicat-Des-Metallos-Local-7625/3577585.html",
+      "https://www.lautjournal.info/articles-mensuels/175/le-7625-durcit-le-ton/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Syndicat des Metallos. section locale 9414",
+    "description_fr": "Section locale 9414 du Syndicat des Métallos à Saint-Jean-sur-Richelieu. Elle administre les dossiers syndicaux locaux des membres rattachés à cette section.",
+    "sources": [
+      "https://www.metallos9414.org/",
+      "https://www.metallos9414.org/nos-coordonnes.html"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Syndicat des agents de la paix en services correctionnels du Quebec",
+    "description_fr": "Syndicat des agents de la paix en services correctionnels du Québec. Il représente les agentes et agents correctionnels dans les établissements de détention du Québec.",
+    "sources": [
+      "https://sapscq.com/",
+      "https://www.csn.qc.ca/syndicats/09-22-022/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des charge-es de cours de l'Universite du Quebec a Chicoutimi (FNEEQ-CSN)",
+    "description_fr": "Syndicat des chargées et chargés de cours de l'UQAC. Il représente les personnes chargées de cours de l'Université du Québec à Chicoutimi.",
+    "sources": [
+      "https://scccuqac.ca/",
+      "https://www.uqac.ca/uqactualites/2024/05/29/le-syndicat-des-chargees-et-charges-de-cours-et-la-direction-de-luqac-procedent-a-la-signature-dune-convention-collective/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des chargees et charges de cours de l'Universite Laval",
+    "description_fr": "Syndicat des chargées et chargés de cours de l'Université Laval. Il représente les personnes chargées de cours qui enseignent à l'Université Laval.",
+    "sources": [
+      "https://www.scccul.ulaval.ca/",
+      "https://www.scccul.ulaval.ca/convention-guidechargesdecours/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des chargees et charges de cours de l'Universite du Quebec en Outaouais (SCCC-UQO)",
+    "description_fr": "Syndicat des chargées et chargés de cours de l'UQO. Il représente les personnes chargées de cours de l'Université du Québec en Outaouais à Gatineau et à Saint-Jérôme.",
+    "sources": [
+      "https://www.sccc-uqo.ca/",
+      "https://uqo.ca/direction-services/decanat-gestion-academique/personnes-chargees-cours"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des cols bleus regroupes de Montreal (SCFP. 301)",
+    "description_fr": "Section locale 301 du SCFP, connue comme le Syndicat des cols bleus regroupés de Montréal. Elle représente des employés municipaux de la Ville de Montréal.",
+    "sources": [
+      "https://www.scfp301.qc.ca/",
+      "https://scfp.qc.ca/municipalites/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des employe(e)s de la recherche de l'Universite de Montreal (SeRUM) / Alliance de la fonction publique du Canada (AFPC)",
+    "description_fr": "Syndicat des employé.e.s de la recherche de l'Université de Montréal. Il représente le personnel de recherche du centre de recherche de l'université, affilié à l'AFPC.",
+    "sources": [
+      "https://www.serum-afpc.com/",
+      "https://www.tvanouvelles.ca/2016/06/27/les-employes-du-centre-de-recherche-du-chu-sainte-justine-demandent-un-arbitre"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des employe-e-s de techniques professionnels  et de bureau d'Hydro-Quebec section locale 2000 SCFP - F.T.Q.",
+    "description_fr": "Syndicat des employé-e-s de techniques professionnelles et de bureau d'Hydro-Québec, section locale 2000 du SCFP. Il représente du personnel de bureau et technique de la société d'État.",
+    "sources": [
+      "https://www.scfp2000.qc.ca/",
+      "https://scfp.qc.ca/changement-de-garde-au-syndicat-des-cols-bleus-regroupes-de-montreal/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des employees et employes de l'Universite de Sherbrooke (SEESUS. SCFP 7498)",
+    "description_fr": "Syndicat des employées et employés de l'Université de Sherbrooke, section locale 7498 du SCFP. Il représente le personnel de soutien de l'université.",
+    "sources": [
+      "https://seesus.ca/",
+      "https://www.usherbrooke.ca/personnel/rh/conventions/seesus"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des employees et employes professionnels-les et de bureau - Quebec (SEPB CTC-FTQ)",
+    "description_fr": "SEPB-Québec, organisation syndicale de bureau, technique et professionnelle affiliée à la FTQ. Elle regroupe plusieurs sections locales au Québec.",
+    "sources": [
+      "https://sepb.qc.ca/",
+      "https://copesepb.ca/fr/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des employees et employes professionnels-les et de bureau - Quebec (SEPB-Quebec)",
+    "description_fr": "SEPB-Québec, organisation syndicale de bureau, technique et professionnelle affiliée à la FTQ. Elle regroupe plusieurs sections locales au Québec.",
+    "sources": [
+      "https://sepb.qc.ca/",
+      "https://copesepb.ca/fr/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des employes (es) de la Confederation de l'UPA-CSN",
+    "description_fr": "Syndicat des employé.es de la Confédération de l'UPA-CSN. Il représente le personnel salarié de la confédération de l'UPA et de certaines fédérations affiliées.",
+    "sources": [
+      "https://secupacsn.monsyndicat.org/",
+      "https://www.csn.qc.ca/actualites/les-travailleurs-de-lupa-conservent-leur-fonds-de-retraite-intact/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des employes de metiers  d'Hydro-Quebec. section locale 1500 (SCFP)",
+    "description_fr": "Syndicat des employé-e-s de métiers d'Hydro-Québec, section locale 1500 du SCFP. Il représente les travailleuses et travailleurs de métier de la société d'État partout au Québec.",
+    "sources": [
+      "https://www.scfp1500.org/",
+      "https://scfp.ca/sections-locales/scfp-1500-hydro-quebec-structure-provinciale-metiers"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des enseignantes et enseignants du Cegep de l'Outaouais",
+    "description_fr": "Syndicat des enseignantes et enseignants du Cégep de l'Outaouais. Il défend les conditions de travail du personnel enseignant du collège public de Gatineau.",
+    "sources": [
+      "https://www.seecofneeq.com/",
+      "https://agir-outaouais.ca/a-propos/membres/syndicat-des-enseignantes-et-enseignants-du-cegep-de-loutaouais-seeco/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des enseignants et enseignantes du Cegep Bois de Boulogne",
+    "description_fr": "Syndicat des enseignants et enseignantes du Cégep Bois-de-Boulogne. Il représente le corps enseignant du cégep montréalais.",
+    "sources": [
+      "https://seecb.ca/",
+      "https://seecb.ca/conventions-et-droits/convention-collective/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des etudiants salaries de l'Universite de Montreal. section locale 17750  AFPC/FTQ",
+    "description_fr": "Syndicat des étudiant.e.s salarié.e.s de l'Université de Montréal, section locale 17750 de l'AFPC. Il représente des personnes salariées étudiantes de l'université.",
+    "sources": [
+      "https://temp.sesum.org/",
+      "https://rh.umontreal.ca/fileadmin/ressourceshumaines/documents/conventions_et_ententes/D_Entente_SESUM_NE_2023-10.pdf"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des fonctionnaires municipaux de Quebec",
+    "description_fr": "Syndicat des fonctionnaires municipaux de Québec. Il représente le personnel fonctionnaire de la Ville de Québec.",
+    "sources": [
+      "https://www.sfmq.qc.ca/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des infirmieres. infirmieres auxiliaires et inhalotherapeutes de l'Est du Quebec (SIIIEQ-CSQ)",
+    "description_fr": "Syndicat des infirmières, infirmières auxiliaires et inhalothérapeutes de l'Est du Québec. Il représente du personnel infirmier et inhalothérapeute dans l'Est du Québec.",
+    "sources": [
+      "https://www.siiieq.lacsq.org/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des intervenantes en petite enfance de Montreal (SIPEM-CSQ)",
+    "description_fr": "Syndicat des intervenantes en petite enfance de Montréal. Il représente des travailleuses de centres de la petite enfance dans la grande région de Montréal.",
+    "sources": [
+      "https://fipeq.org/evenements/syndicat-des-intervenantes-en-petite-enfance-de-montreal-les-negociations-setirent/",
+      "https://fipeq.org/nous-joindre/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des intervenantes et intervenants de  la sante du Nord-Est quebecois (SIISNEQ)",
+    "description_fr": "Syndicat régional de la santé du Nord-Est québécois. Il représente des infirmières, infirmières auxiliaires et inhalothérapeutes dans le Nord-Est du Québec.",
+    "sources": [
+      "https://siisneq.lacsq.org/a-propos/",
+      "https://www.cvs.saguenay.ca/chicoutimi/entreprises/syndicat-des-intervenantes-et-intervenants-de-la-sante-du-nord-est-quebecois/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des metallos. section locale 8922",
+    "description_fr": "Section locale 8922 du Syndicat des Métallos, active dans le secteur de la sécurité privée au Québec. Les sources consultées la présentent comme un syndicat de ce milieu.",
+    "sources": [
+      "https://www.uasq8922.org/",
+      "https://www.metallos.org/notre-syndicat/sections-locales/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des ouvriers du fer et titane (CSN)",
+    "description_fr": "Syndicat des ouvriers du fer et titane–CSN. Il regroupe des travailleuses et travailleurs de Rio Tinto Fer et Titane à Sorel-Tracy.",
+    "sources": [
+      "https://www.synfet.ca/",
+      "https://www.csn.qc.ca/syndicats/10-25-020/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des producteurs forestiers du Bas Saint-Laurent",
+    "description_fr": "Syndicat des producteurs forestiers du Bas-Saint-Laurent. Il représente les propriétaires forestiers privés de la région et défend leurs intérêts socio-économiques.",
+    "sources": [
+      "https://www.spfbsl.com/",
+      "https://www.spfbsl.com/nous-joindre"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des producteurs forestiers du Sud du Quebec",
+    "description_fr": "Syndicat des producteurs forestiers du Sud du Québec. Il représente les propriétaires forestiers privés de l'Estrie et de la Montérégie.",
+    "sources": [
+      "https://spbestrie.qc.ca/",
+      "https://estrie.upa.qc.ca/citoyen/a-propos/syndicats-specialises/titre-defaut-5"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des professeur-e-s du Cegep Francois-Xavier Garneau",
+    "description_fr": "Syndicat des professeur-e-s du Collège François-Xavier-Garneau. Il représente le personnel enseignant du cégep de Québec.",
+    "sources": [
+      "https://spcfxg.qc.ca/",
+      "https://fneeq.qc.ca/fr/nos-syndicats/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des professeures et professeurs de l'U.Q.A.C.",
+    "description_fr": "Syndicat des professeures et professeurs de l'UQAC. Il représente le corps professoral de l'Université du Québec à Chicoutimi.",
+    "sources": [
+      "https://www.uqac.ca/sppuqac/",
+      "https://www.uqac.ca/sppuqac/presidence/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des professeures et professeurs de l'Universite du Quebec a Montreal",
+    "description_fr": "Syndicat des professeures et professeurs de l'Université du Québec à Montréal. Il défend les conditions de travail du corps professoral de l'UQAM.",
+    "sources": [
+      "https://spuq.org/",
+      "https://spuq.org/convention-collective-2022-2027/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des professeures et professeurs du Cegep Limoilou",
+    "description_fr": "Syndicat des professeures et professeurs du Cégep Limoilou. Il représente le personnel enseignant du cégep de Québec.",
+    "sources": [
+      "https://sppcl.org/",
+      "https://fneeq.qc.ca/fr/nos-syndicats/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des professeures et professeurs du College d'enseignement general et professionnel de Levis-Lauzon",
+    "description_fr": "Syndicat des professeures et professeurs du Cégep de Lévis-Lauzon. Il représente le corps enseignant du collège de Lévis.",
+    "sources": [
+      "https://www.cegeplevis.ca/",
+      "https://www.scccul.ulaval.ca/info_scccul/is_actualites/is_autres_evenements/le-syndicat-des-professeures-et-professeurs-du-cegep-de-levis-lauzon-denonce-lattitude-de-leur-administration/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Syndicat des professeures et professeurs enseignants de l'UQAM (CSN)",
+    "description_fr": "Syndicat des professeures et professeurs enseignants de l'UQAM (CSN). Il représente une autre unité professorale de l'UQAM affiliée à la CSN.",
+    "sources": [
+      "https://sppeuqam.org/",
+      "https://www.csn.qc.ca/syndicats/syndicat-des-professeures-et-professeurs-enseignants-de-luqam-sppeuqam-csn/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des professeurs du Cegep Saint-Jerome",
+    "description_fr": "Syndicat des professeurs du Cégep Saint-Jérôme. Il représente le corps professoral du cégep des Laurentides.",
+    "sources": [
+      "https://www.spcstj.org/",
+      "https://www.cstj.qc.ca/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des professeurs du Cegep de Ste-Foy",
+    "description_fr": "Syndicat des professeurs du Cégep de Sainte-Foy. Il représente le personnel enseignant du cégep de Québec.",
+    "sources": [
+      "https://sppcsf.com/",
+      "https://www.pressegauche.org/_Syndicat-des-professeures-et-professeurs-du-Cegep-de-Sainte-Foy-SPPCSF_"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des professeurs du Cegep de Trois-Rivieres (CSN)",
+    "description_fr": "Syndicat des professeurs du Cégep de Trois-Rivières. Il représente le corps enseignant du cégep trifluvien.",
+    "sources": [
+      "https://www.cegeptr.qc.ca/tags/syndicat-des-professeurs-e-s-du-cegep-de-trois-rivieres/page/2/",
+      "https://fondation.cegeptr.qc.ca/partenaires/syndicat-des-professeures-du-cegep-de-trois-rivieres/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Syndicat des professeurs du college de l'Abitibi-Temiscamingue",
+    "description_fr": "Syndicat du personnel enseignant du Cégep de l'Abitibi-Témiscamingue. Il défend les conditions de travail des professeurs du collège régional de Rouyn-Noranda.",
+    "sources": [
+      "https://seecat.monsyndicat.org/",
+      "https://fneeq.qc.ca/fr/nos-syndicats/",
+      "https://www.cegepat.qc.ca/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Syndicat des professeurs et professeures de l'Universite Laval (SPUL)",
+    "description_fr": "Syndicat des professeurs et professeures de l'Université Laval (SPUL). Il représente le corps professoral de l'Université Laval et défend ses conditions de travail.",
+    "sources": [
+      "https://spul.ca/",
+      "https://www.ulaval.ca/plan-du-campus/syndicat-des-professeurs-et-professeures-de-luniversite-laval"
+    ],
+    "confidence": "high"
+  }
+]
