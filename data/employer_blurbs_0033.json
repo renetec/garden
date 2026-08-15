@@ -1,0 +1,435 @@
+[
+  {
+    "name": "Centre de services scolaire du Chemin-du-Roy",
+    "description_fr": "Organisme public du réseau scolaire québécois. Il administre les services éducatifs sur un territoire donné et soutient les écoles, le personnel et les élèves de la région.",
+    "sources": [
+      "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/poser-candidature/coordonnees-centres-services-scolaires"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre de services scolaire du Fer",
+    "description_fr": "Organisme public du réseau scolaire québécois. Il administre les services éducatifs sur un territoire donné et soutient les écoles, le personnel et les élèves de la région.",
+    "sources": [
+      "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/poser-candidature/coordonnees-centres-services-scolaires"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre de services scolaire du Fleuve-et-des-Lacs",
+    "description_fr": "Organisme public du réseau scolaire québécois. Il administre les services éducatifs sur un territoire donné et soutient les écoles, le personnel et les élèves de la région.",
+    "sources": [
+      "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/poser-candidature/coordonnees-centres-services-scolaires"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre de services scolaire du Lac-Abitibi",
+    "description_fr": "Organisme public du réseau scolaire québécois. Il administre les services éducatifs sur un territoire donné et soutient les écoles, le personnel et les élèves de la région.",
+    "sources": [
+      "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/poser-candidature/coordonnees-centres-services-scolaires"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre de services scolaire du Lac-Saint-Jean",
+    "description_fr": "Organisme public du réseau scolaire québécois. Il administre les services éducatifs sur un territoire donné et soutient les écoles, le personnel et les élèves de la région.",
+    "sources": [
+      "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/poser-candidature/coordonnees-centres-services-scolaires"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre de services scolaire du Lac-Temiscamingue",
+    "description_fr": "Organisme public du réseau scolaire québécois. Il administre les services éducatifs sur un territoire donné et soutient les écoles, le personnel et les élèves de la région.",
+    "sources": [
+      "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/poser-candidature/coordonnees-centres-services-scolaires"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre de services scolaire du Littoral",
+    "description_fr": "Organisme public du réseau scolaire québécois. Il administre les services éducatifs sur un territoire donné et soutient les écoles, le personnel et les élèves de la région.",
+    "sources": [
+      "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/poser-candidature/coordonnees-centres-services-scolaires"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre de services scolaire du Pays-des-Bleuets",
+    "description_fr": "Organisme public du réseau scolaire québécois. Il administre les services éducatifs sur un territoire donné et soutient les écoles, le personnel et les élèves de la région.",
+    "sources": [
+      "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/poser-candidature/coordonnees-centres-services-scolaires"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre de services scolaire du Val-des-Cerfs",
+    "description_fr": "Organisme public du réseau scolaire québécois. Il administre les services éducatifs sur un territoire donné et soutient les écoles, le personnel et les élèves de la région.",
+    "sources": [
+      "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/administration-encadrements/gouvernance-scolaire/poser-candidature/coordonnees-centres-services-scolaires"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre de spiritualite Manrese",
+    "description_fr": "Centre de spiritualité jésuite situé à Québec. Il offre de l'accompagnement spirituel, de la formation et des ressources inspirées de la tradition ignatienne.",
+    "sources": [
+      "https://www.jesuits.org/ministries/centre-de-spiritualite-manrese/",
+      "https://www.canadahelps.org/en/charities/centre-de-spiritualite-manrese/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre de transformation du logement communautaire",
+    "description_fr": "Réseau d'organisations qui soutient le secteur canadien du logement communautaire. Il donne accès à des outils, des ressources financières et des pratiques exemplaires pour appuyer la croissance et la transformation du secteur.",
+    "sources": [
+      "https://www.cmhc-schl.gc.ca/professionnels/financement-de-projets-et-financement-hypothecaire/programmes-de-financement/logement-communautaire-social/le-centre-de-transformation-du-logement-communautaire"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre des Arts de la Scene Pauline Julien",
+    "description_fr": "Diffuseur culturel et salle de spectacle de l'ouest de l'île de Montréal, située à Sainte-Geneviève. Il présente une programmation en arts de la scène et soutient la vie culturelle francophone.",
+    "sources": [
+      "https://pauline-julien.com/",
+      "https://pauline-julien.com/spj/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre du Golf Ufo inc.",
+    "description_fr": "Complexe de golf à Laval offrant des parcours, des abonnements et des privilèges de jeu à ses membres.",
+    "sources": [
+      "https://www.golfufo.com/fr/page/membres.html"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Centre du camion Beaudoin inc.",
+    "description_fr": "Concessionnaire de camions à Drummondville lié au Réseau Dynamique. L'entreprise fournit des services de vente et de soutien pour véhicules lourds.",
+    "sources": [
+      "https://www.ccid.qc.ca/entreprise/centre-du-camion-beaudoin-inc/",
+      "https://reseaudynamique.com/concessionnaire/drummondville"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre feminin du Saguenay inc.",
+    "description_fr": "Organisme communautaire de Chicoutimi. Les sources consultées l'associent à de l'aide, de l'écoute et à des services liés au logement et à l'entraide.",
+    "sources": [
+      "https://sante.gouv.qc.ca/repertoire-ressources/ressource/?nofiche=44677",
+      "https://macommunaute.ca/bottin-des-organismes/centrefeminindusaguenayinc/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Centre financier Iberville-Champlain inc.",
+    "description_fr": "Cabinet de services financiers à Brossard. Les sources consultées le rattachent au réseau SFL Gestion de patrimoine et à des activités de planification financière et de gestion de patrimoine.",
+    "sources": [
+      "https://www.emploisadmin.com/fr/offre/analyste-administratifanalyste-administrative/178614/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Centre financier S.F.L. du Littoral inc.",
+    "description_fr": "Cabinet de services financiers à Rivière-du-Loup. Il est associé au réseau SFL et à des services de courtage ou de planification financière.",
+    "sources": [
+      "https://konvention.ca/conventions-publiques/employeur/centre-financier-sfl-du-littoral-inc"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Centre financier SFL Westmount inc.",
+    "description_fr": "Cabinet de services financiers du réseau SFL à Westmount. Les sources consultées l'associent à des activités de planification financière et de services-conseils.",
+    "sources": [
+      "https://konvention.ca/conventions-publiques/employeur/centre-financier-sfl-westmount-inc"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Centre financier SFL des Deux Rives inc.",
+    "description_fr": "Cabinet de services financiers du réseau SFL à Québec. Les sources consultées le relient à des services de planification financière et d'assurance.",
+    "sources": [
+      "https://konvention.ca/conventions-publiques/employeur/centre-financier-sfl-des-deux-rives-inc"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Centre hospitalier St-Francois inc.",
+    "description_fr": "Établissement privé conventionné de soins et d'hébergement situé à Québec. Les documents du MSSS le répertorient dans la région de la Capitale-Nationale.",
+    "sources": [
+      "https://m02.pub.msss.rtss.qc.ca/M02Etablissement.asp?CdIntervSocSan=605",
+      "https://publications.msss.gouv.qc.ca/msss/fichiers/statistiques/rapports-financiers/2024/2869-4321.pdf"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Centre hospitalier de l'Universite de Montreal",
+    "description_fr": "Grand centre hospitalier universitaire de Montréal. Il offre des soins généraux, spécialisés et surspécialisés et mène des activités de recherche et d'innovation.",
+    "sources": [
+      "https://www.chumontreal.qc.ca/propos-chum",
+      "https://www.chumontreal.qc.ca/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre hospitalier universitaire Sainte-Justine",
+    "description_fr": "Grand centre hospitalier universitaire mère-enfant de Montréal. Sa mission est d'améliorer la santé des enfants, des adolescents, des femmes et des mères du Québec.",
+    "sources": [
+      "https://www.chusj.org/fr/A-propos-de-nous/Qui-sommes-nous",
+      "https://www.chusj.org/fr/a-propos/transformer-la-vie-de-generations/Mission-valeurs"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux de Chaudiere-Appalaches",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux de Lanaudiere",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux de Laval",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux de l'Abitibi-Temiscamingue",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux de l'Outaouais",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux de la Cote-Nord",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux de la Gaspesie",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux de la Monteregie-Centre",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux de la Monteregie-Est",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux de la Monteregie-Ouest",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux des Laurentides",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux des iles",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre de sante et de services sociaux du Bas-Saint-Laurent",
+    "description_fr": "Établissement public régional du réseau de la santé et des services sociaux. Il coordonne et offre des services de santé, sociaux, d'hébergement et de proximité sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre universitaire de sante et de services sociaux de l'Est-de-l'ile-de-Montreal",
+    "description_fr": "Établissement public universitaire du réseau de la santé et des services sociaux. Il regroupe des missions de soins, de services sociaux, d'enseignement et, selon les secteurs, de recherche sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre universitaire de sante et de services sociaux de l'Estrie - Centre hospitalier universitaire de Sherbrooke",
+    "description_fr": "Établissement public universitaire du réseau de la santé et des services sociaux. Il regroupe des missions de soins, de services sociaux, d'enseignement et de recherche sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre universitaire de sante et de services sociaux de l'Ouest-de-l'ile-de-Montreal",
+    "description_fr": "Établissement public universitaire du réseau de la santé et des services sociaux. Il regroupe des missions de soins, de services sociaux, d'enseignement et de recherche sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre universitaire de sante et de services sociaux de la Capitale-Nationale",
+    "description_fr": "Établissement public universitaire du réseau de la santé et des services sociaux. Il regroupe des missions de soins, de services sociaux, d'enseignement et de recherche sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre universitaire de sante et de services sociaux de la Mauricie et du Centre-du-Quebec",
+    "description_fr": "Établissement public universitaire du réseau de la santé et des services sociaux. Il regroupe des missions de soins, de services sociaux, d'enseignement et de recherche sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre universitaire de sante et de services sociaux du Centre-Ouest-de-l'ile-de-Montreal",
+    "description_fr": "Établissement public universitaire du réseau de la santé et des services sociaux. Il regroupe des missions de soins, de services sociaux, d'enseignement et de recherche sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre universitaire de sante et de services sociaux du Centre-Sud-de-l'ile-de-Montreal",
+    "description_fr": "Établissement public universitaire du réseau de la santé et des services sociaux. Il regroupe des missions de soins, de services sociaux, d'enseignement et de recherche sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre universitaire de sante et de services sociaux du Nord-de-l'ile-de-Montreal",
+    "description_fr": "Établissement public universitaire du réseau de la santé et des services sociaux. Il regroupe des missions de soins, de services sociaux, d'enseignement et de recherche sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre integre universitaire de sante et de services sociaux du Saguenay - Lac-Saint-Jean",
+    "description_fr": "Établissement public universitaire du réseau de la santé et des services sociaux. Il regroupe des missions de soins, de services sociaux, d'enseignement et de recherche sur son territoire.",
+    "sources": [
+      "https://msss.gouv.qc.ca/reseau/systeme-de-sante-et-de-services-sociaux-en-bref/gouvernance-et-organisation-des-services/",
+      "https://msss.gouv.qc.ca/professionnels/reseau/information-pl15/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre international de sejour de Quebec inc.",
+    "description_fr": "Organisme sans but lucratif qui exploite l'Auberge internationale de Québec. Il est associé au réseau Hostelling International et offre de l'hébergement touristique.",
+    "sources": [
+      "https://www.aubergeinternationalequebec.ca/politique-de-confidentialite-et-de-cookies"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Centre l'Autre Maison inc.",
+    "description_fr": "Organisme communautaire d'intervention de crise dans le sud-ouest de Montréal. Ses services sont liés à l'intervention de crise et au soutien psychosocial.",
+    "sources": [
+      "https://centreautremaison.com/",
+      "https://macommunaute.ca/bottin-des-organismes/autremaison/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre l'Entre-Toit",
+    "description_fr": "Organisme communautaire d'hébergement et de suivi en psychiatrie légale communautaire. Il soutient la stabilisation et la réinsertion sociale de personnes vivant avec des enjeux de santé mentale, de justice ou de toxicomanie.",
+    "sources": [
+      "https://lentretoit.org/",
+      "https://www.csn.qc.ca/accreditations/stt-du-centre-lentre-toit-csn/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre local de developpement du  Haut-St-Francois",
+    "description_fr": "Organisme de développement économique local du Haut-Saint-François. Il soutient les entreprises et la création d'emplois sur son territoire.",
+    "sources": [
+      "https://cldhsf.com/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre national en electrochimie et en technologies environnementales inc.",
+    "description_fr": "Centre de recherche appliquée en électrochimie et en technologies environnementales à Shawinigan. Il mène des activités de recherche et de transfert technologique.",
+    "sources": [
+      "https://cnete.qc.ca/",
+      "https://www.canada.ca/fr/nouvelles/archive/2013/04/gouvernement-canada-appuie-centre-national-electrochimie-technologies-environnementales-inc-.html"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Centre petite enfance Belle Bulle",
+    "description_fr": "Centre de la petite enfance à Joliette. Il offre des services de garde éducatifs et accueille de jeunes enfants dans deux installations.",
+    "sources": [
+      "https://www.travailetudespetiteenfance.ca/trouver-mon-employeur/centre-de-la-petite-enfance-belle-bulle",
+      "https://www.repertoirelanaudiere.qc.ca/organisme/centre-de-la-petite-enfance-belle-bulle"
+    ],
+    "confidence": "high"
+  }
+]
