@@ -1,0 +1,450 @@
+[
+  {
+    "name": "Lallier Automobile (Quebec) inc.",
+    "description_fr": "Concessionnaire automobile à Québec, rattaché au groupe Lallier Ste-Foy. L'entreprise vend des véhicules neufs et d'occasion et offre aussi l'entretien et les pièces.",
+    "sources": [
+      "https://www.opc.gouv.qc.ca/pdf-liste-des-permis/?tx_wllistepermis_pi1%5Bcd%5D=CO",
+      "https://www.lallierstefoy.com/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Lallier Honda 40-640",
+    "description_fr": "Concessionnaire Honda à Terrebonne, dans le secteur de Lachenaie. Le site officiel met de l'avant la vente de véhicules neufs et d'occasion ainsi que les services d'atelier, de pièces et de carrosserie.",
+    "sources": [
+      "https://www.lallierhonda40-640.com/fr",
+      "https://www.waze.com/fr/live-map/directions/ca/qc/terrebonne/lallier-honda-40-640?to=place.ChIJB-UFNnHnyEwRvx3kKcT--s4"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Lambert Somec inc.",
+    "description_fr": "Entreprise de construction établie à Québec et Boucherville. Son activité principale est la construction institutionnelle, industrielle et commerciale.",
+    "sources": [
+      "https://lambertsomec.com/",
+      "https://cciquebec.ca/membre/lambert-somec-inc/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Lanau Bus S.E.C.",
+    "description_fr": "Transporteur d'autobus basé à Terrebonne. Les sources sectorielles le classent parmi les membres transporteurs, avec des activités de transport urbain, interurbain et adapté.",
+    "sources": [
+      "https://federationautobus.com/repertoire-des-membres/fiche-de-membre/?fid=420",
+      "https://cupe.ca/collective-agreement/26809"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Lanauco Foresterie inc.",
+    "description_fr": "Entreprise de services forestiers à Saint-Alexis. Les documents publics la rattachent au déboisement, à l'abattage et à l'exploitation forestière.",
+    "sources": [
+      "https://www.hydroquebec.com/data/fournisseurs/pdf/maitrise-de-la-vegetation-lignes-de-distribution-2021-10-27.pdf",
+      "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/travail/acces-information/documents-transmis/2025/189/PDF/2021/AI_greve_lockout_2021_12.pdf"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Landry Automobiles ltee",
+    "description_fr": "Concessionnaire automobile à Laval, associé à la marque Chrysler Dodge Jeep Ram. Le groupe exploite une activité de vente de véhicules neufs et de service après-vente.",
+    "sources": [
+      "https://www.jeep.ca/en/dealers/C4924",
+      "https://www.dealerrater.ca/dealer/Landry-Automobiles-Ltee-review-33257/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Lantic erable inc.",
+    "description_fr": "Entreprise de transformation du sirop d'érable à Granby. Elle est présentée comme un grand fournisseur de produits de l'érable, avec des usines au Québec.",
+    "sources": [
+      "https://alimentsduquebec.com/entreprises/lantic-erable-inc",
+      "https://lanticrogers.com/fr/maple/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Lantic inc.",
+    "description_fr": "Entreprise montréalaise de sucre et d'édulcorants naturels. Elle exploite une raffinerie à Montréal et fournit des produits sucrants pour les marchés de détail et industriels.",
+    "sources": [
+      "https://lanticrogers.com/",
+      "https://ca.linkedin.com/company/lantic-inc"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Laquerre Ford inc.",
+    "description_fr": "Concessionnaire Ford à Victoriaville. Les répertoires automobiles le présentent comme un marchand de véhicules neufs et d'occasion avec service et inventaire en ligne.",
+    "sources": [
+      "https://reviews.birdeye.com/laquerre-ford-inc-167797779903502",
+      "https://www.autohebdo.net/concessionnaires/51772166?srsltid=AfmBOoq_DpyEvsak9sDsASnUoEOreb0w1cDksxZ4iMKVhUWAT7-_FykL"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Lar Machinerie inc.",
+    "description_fr": "Entreprise de machinerie établie à Métabetchouan-Lac-à-la-Croix. Les répertoires d'emploi et de fournisseurs la classent dans la machinerie industrielle.",
+    "sources": [
+      "https://www.lar.qc.ca/fr/carriere",
+      "https://www.jobillico.com/voir-entreprise/lar-machinerie-inc"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Larochelle Distribution et Services enr.",
+    "description_fr": "Entreprise de Québec active en distribution et services. Les conventions collectives la classent dans le commerce de gros de machines, matériel et fournitures.",
+    "sources": [
+      "https://www.tat.gouv.qc.ca/uploads/tat_registres/Q-12-046.pdf",
+      "https://konvention.ca/conventions-publiques/centrale/ind-loc?lang=en&page=18"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Laurentide Re-Sources inc.",
+    "description_fr": "Entreprise de Shawinigan spécialisée dans la récupération et le recyclage de peinture post-consommation. Elle collecte, trie et remet en marché des peintures et produits liés.",
+    "sources": [
+      "https://www.peintureboomerang.com/en/our-involvement/",
+      "https://societelaurentide.ca/en/laurentide-environment/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Laurier Architectural inc.",
+    "description_fr": "Entreprise de Laurier-Station liée aux produits architecturaux. Les sources publiques la rattachent notamment au verre isolant et à des produits pour fenêtres et portes.",
+    "sources": [
+      "https://www.namicertification.com/wp-content/uploads/2021/06/NI013701-R5.pdf",
+      "https://www.csaregistries.ca/GHG_VR_Listing/CompanyProfile_Screen?CompanyId=606&RoleId=0"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Laurier Mazda (178018 Canada inc.)",
+    "description_fr": "Concessionnaire Mazda à Québec, dans le secteur de Sainte-Foy. L'entreprise vend des véhicules neufs et d'occasion et offre des services d'atelier.",
+    "sources": [
+      "https://lauriermazda.com/",
+      "https://ca.linkedin.com/company/laurier-mazda"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Lauzon - Planchers de bois exclusifs inc.",
+    "description_fr": "Fabricant de planchers de bois basé à Thurso. L'entreprise est aussi associée à des opérations forestières et à la transformation du bois dans l'Outaouais.",
+    "sources": [
+      "https://www.pagesjaunes.ca/bus/Quebec/Thurso/Lauzon-Planchers-De-Bois-Exclusifs-Inc/101247522.html",
+      "https://ca.fsc.org/ca-en/newsfeed/forest-management-certification-reassessment-of-lauzon-planchers-de-bois-exclusifs"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Laval Fortin ltee",
+    "description_fr": "Entreprise de construction établie à Alma. Ses activités couvrent le génie civil, la construction institutionnelle et commerciale, ainsi que les secteurs minier et industriel.",
+    "sources": [
+      "https://ca.linkedin.com/company/laval-fortin-lt%C3%A9e",
+      "https://www.portailconstructo.com/batiguide/laval_fortin_ltee"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Laval Volkswagen ltee",
+    "description_fr": "Concessionnaire Volkswagen à Québec. Les répertoires automobiles le présentent comme un établissement de vente de véhicules neufs et d'occasion avec service.",
+    "sources": [
+      "https://www.pagesjaunes.ca/bus/Quebec/Quebec/Laval-Volkswagen-Ltee/1799817.html",
+      "https://www.pirelli.com/tires/fr-ca/voiture/garages-magasins-de-pneus/canada/qu%C3%A9bec/ca0007100629"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Lavil Entrepot inc.",
+    "description_fr": "Entreprise d'entreposage au Saguenay. Le registre québécois la classe dans les services d'entreposage et la gestion d'entrepôts.",
+    "sources": [
+      "https://b2bhint.com/fr/company/ca-qc/lavil-entrepot-inc--1179581211",
+      "https://konvention.ca/conventions-publiques/centrale/ftq?page=99"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Le Bon Dieu dans la rue. organisation pour jeunes adultes",
+    "description_fr": "Organisme montréalais qui vient en aide aux jeunes sans-abri ou en situation précaire. Il offre de l'accompagnement, de l'hébergement et du soutien communautaire.",
+    "sources": [
+      "https://www.charitydata.ca/charity/le-bon-dieu-dans-la-rue-organisation-pour-jeunes-adultes/138449020RR0001/",
+      "https://www.canadahelps.org/fr/organismesdebienfaisance/dans-la-rue/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Centre Mechtilde",
+    "description_fr": "Maison d'hébergement pour femmes à Gatineau. L'organisme accompagne les femmes vivant de la violence conjugale ou familiale et leurs enfants.",
+    "sources": [
+      "https://www.centremechtilde.ca/",
+      "https://fmhf.ca/maisons/centre-mechtilde/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Centre Sheraton Limited Partnership",
+    "description_fr": "Entité d'exploitation hôtelière liée au Centre Sheraton Montréal. Les sources publiques la rattachent au secteur de l'hébergement et à l'hôtel Sheraton de Montréal.",
+    "sources": [
+      "https://www.canadabuys.canada.ca/",
+      "https://konvention.ca/c/le-centre-sheraton-limited-partnership-unifor"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Centre d'Aide 24-7",
+    "description_fr": "Organisme communautaire de Gatineau offrant de l'aide et du soutien psychosocial. Son site le décrit comme accessible aux personnes vivant des crises, des troubles de santé mentale ou des difficultés psychosociales.",
+    "sources": [
+      "https://centredaide247.com/",
+      "https://centredaide247.com/nous-joindre/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Centre d'action benevole des Sources",
+    "description_fr": "Centre d'action bénévole de Val-des-Sources. Il coordonne et développe l'action bénévole dans la communauté et offre des services locaux d'entraide.",
+    "sources": [
+      "https://www.cabdessources.org/",
+      "https://cancerquebec.ca/ressources/le-centre-daction-benevole-des-sources/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Centre de la petite enfance Fleurimont inc.",
+    "description_fr": "Centre de la petite enfance en Estrie. Il offre des services de garde en installation et en milieu familial, avec un rôle de bureau coordonnateur.",
+    "sources": [
+      "https://app.nooe.org/donner/456273a3-2394-4017-a780-77626ae9b16e",
+      "https://www.travailetudespetiteenfance.ca/trouver-mon-employeur/cpe-fleurimont-inc"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Centre de la petite enfance Hellenique Foyer d'Enfants",
+    "description_fr": "Centre de la petite enfance à Montréal. Les listes syndicales le classent parmi les CPE de la région montréalaise, ce qui indique un service de garde éducatif pour jeunes enfants.",
+    "sources": [
+      "https://konvention.ca/conventions-publiques/secteur/services-de-sante-et-services-sociaux?page=34"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Le Centre de la petite enfance La Sourciere",
+    "description_fr": "Centre de la petite enfance à Wotton. Les documents publics le rattachent à un service de garde subventionné pour les jeunes enfants.",
+    "sources": [
+      "https://www.mrcdessources.com/wp-content/uploads/bsk-pdf-manager/2021/04/PV_seance_2009-06-15.pdf"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Le Centre de la petite enfance Les petits lutins de Roussin",
+    "description_fr": "Centre de la petite enfance à Montréal. Les répertoires québécois le classent comme service de garde subventionné offrant des places pour les jeunes enfants.",
+    "sources": [
+      "https://www.garderiesauquebec.ca/montreal/le-centre-de-la-petite-enfance-les-petits-lutins-de-roussin.php",
+      "https://www.infocomplsg.famille.gouv.qc.ca/Apps/ICSG/InformationsComplementaires?Compo=30059193"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Centre de la petite enfance Ritourn'Ailes de Sept-iles",
+    "description_fr": "Centre de la petite enfance à Sept-Îles. Les sources récentes mentionnent des travaux d'agrandissement et de nouvelles places subventionnées.",
+    "sources": [
+      "https://lenord-cotier.com/2026/06/16/55-nouvelles-places-en-cpe-pour-sept-iles-et-uashat-mak-mani-utenam/",
+      "https://konvention.ca/c/le-centre-de-la-petite-enfance-ritournailes-de-sept-iles-syndicat-des-travailleuses-et-des-travailleurs-de-cpe-de-sept-iles-csn"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Centre de la petite enfance de Matane",
+    "description_fr": "Centre de la petite enfance et bureau coordonnateur à Matane. La corporation est sans but lucratif et subventionnée par le ministère de la Famille.",
+    "sources": [
+      "https://gw.micro-acces.com/cpedelamatanie/publique/",
+      "https://www.emploisensante.com/fr/entreprise/le-centre-de-la-petite-enfance-de-matane/11022"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Centre de la petite enfance l'Univers des copains",
+    "description_fr": "Centre de la petite enfance à Rimouski. Les reportages récents le décrivent comme une garderie/CPE située sur le campus de l'UQAR.",
+    "sources": [
+      "https://voiesversprosperite.ca/media-roundup/radio-canada-un-cpe-de-rimouski-perd-deux-educatrices-pour-des-questions-dimmigration/",
+      "https://muckrack.com/lisa-marie-belanger-7/articles"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Le Centre de la petite enfance la Cachette",
+    "description_fr": "Centre de la petite enfance à Laval offrant un milieu de garde éducatif pour les jeunes enfants. Les répertoires d'employeur et communautaires le décrivent comme un organisme de services de garde.",
+    "sources": [
+      "https://www.travailetudespetiteenfance.ca/trouver-mon-employeur/centre-de-la-petite-enfance-la-cachette",
+      "https://macommunaute.ca/bottin-des-organismes/centredelapetiteenfancelacachettecpe/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Centre de renovation Boucherville inc.  (Rona Renovateur)",
+    "description_fr": "Magasin de rénovation à Boucherville affilié à RONA. Les conventions collectives le situent dans le commerce de détail des matériaux et articles de rénovation.",
+    "sources": [
+      "https://konvention.ca/c/le-centre-de-renovation-boucherville-inc-rona-renovateur-teamsters-quebec-local-1999",
+      "https://konvention.ca/conventions-publiques/employeur/le-centre-de-renovation-boucherville-inc-rona-renovateur"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Centre du Camion Cowansville inc.",
+    "description_fr": "Établissement de Cowansville lié aux camions et au service de véhicules lourds. Le répertoire de la SAAQ le présente comme mandataire en vérification de véhicules routiers.",
+    "sources": [
+      "https://saaq.gouv.qc.ca/trouver-point-de-service/details/953",
+      "https://konvention.ca/conventions-publiques/employeur/le-centre-du-camion-cowansville-inc"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Centre regional de services aux bibliotheques publiques de l'Outaouais inc.",
+    "description_fr": "Organisme régional de soutien aux bibliothèques publiques en Outaouais. Il coordonne des services partagés et du soutien pour les bibliothèques du réseau local.",
+    "sources": [
+      "https://konvention.ca/conventions-publiques/employeur/le-centre-regional-de-services-aux-bibliotheques-publiques-de-loutaouais-inc",
+      "https://cantley.ca/wp-content/uploads/2017/11/2008-02-05-pv-conseil.pdf"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "name": "Le Chateau Amqui S.E.C.",
+    "description_fr": "Résidence privée pour aînés à Amqui. Les registres du MSSS l'identifient comme une résidence pour personnes âgées.",
+    "sources": [
+      "https://k10.pub.msss.rtss.qc.ca/public/K10ConsFormAbg.asp?Registre=7453",
+      "https://www.rqra.qc.ca/liste_compagnies"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Chateau Pont-Rouge S.E.C.",
+    "description_fr": "Résidence privée pour aînés à Pont-Rouge. Les registres du MSSS et les annuaires la classent comme résidence pour personnes âgées.",
+    "sources": [
+      "https://k10.pub.msss.rtss.qc.ca/public/formulaire/K10FormCons.asp?noForm=7303",
+      "https://www.pagesjaunes.ca/bus/Quebec/Pont-Rouge/Le-Chateau-Pont-Rouge-S-E-C/101195536.html"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Citadin 2022 inc.",
+    "description_fr": "Résidence privée pour aînés à Montréal. Les décisions du Tribunal administratif du travail indiquent qu'elle exploite une résidence pour aînés autonomes et semi-autonomes.",
+    "sources": [
+      "https://k10.pub.msss.rtss.qc.ca/public/formulaire/K10FormCons.asp?noForm=4217",
+      "https://www.tat.gouv.qc.ca/uploads/tat_registres/1372403.docx.pdf"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Club Laval-sur-le-Lac",
+    "description_fr": "Club privé de golf à Laval. Il exploite deux parcours de championnat et s'inscrit parmi les clubs de golf privés les plus anciens du Québec.",
+    "sources": [
+      "https://clsll.ca/",
+      "https://www.golfcanada.ca/fr/golf-facility/le-club-laval-sur-le-lac-fr/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Club de Golf Royal Quebec",
+    "description_fr": "Club de golf semi-privé à Boischatel. Fondé au XIXe siècle, il offre 36 trous et des installations de type country club.",
+    "sources": [
+      "https://royalquebec.com/",
+      "https://www.quebecvacances.com/fr/attractions/club-de-golf-royal-quebec"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Club de Golf de la Vallee du Richelieu inc.",
+    "description_fr": "Club privé de golf à Sainte-Julie. Il exploite deux parcours de championnat et accueille des activités de golf et des événements pour ses membres.",
+    "sources": [
+      "https://www.facebook.com/CGVALLEEDURICHELIEU/",
+      "https://www.reliefdesign.ca/fr/projets/golf-vallee-du-richelieu"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Club de golf Port-Alfred inc.",
+    "description_fr": "Club de golf à La Baie, dans le secteur de Saguenay. Les conventions collectives et les répertoires sectoriels le rattachent aux services de loisirs et de golf.",
+    "sources": [
+      "https://konvention.ca/conventions-publiques/employeur/le-club-de-golf-port-alfred-inc",
+      "https://www.acgq.ca/les-membres/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le College Champagneur",
+    "description_fr": "Établissement d'enseignement privé secondaire à Rawdon. Il accueille des élèves du secondaire en français et mise sur un encadrement personnalisé.",
+    "sources": [
+      "https://www.feep.qc.ca/ecoles-privees-quebec/college-champagneur",
+      "https://en.wikipedia.org/wiki/Coll%C3%A8ge_Champagneur"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le College Francais Primaire Inc.",
+    "description_fr": "École primaire privée liée au Collège Français. Les sources officielles la présentent comme un établissement d'enseignement privé à Montréal et Longueuil.",
+    "sources": [
+      "https://www.collegefrancais.ca/",
+      "https://www.journaldemontreal.com/2023/09/02/le-college-francais-65-ans-de-tradition-et-dinnovation"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Devoir inc.",
+    "description_fr": "Société éditrice du quotidien francophone Le Devoir, basé à Montréal. Le journal est indépendant et distribué au Québec et ailleurs au Canada.",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Le_Devoir",
+      "https://www.zoominfo.com/c/le-devoir/22282783"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le F.A.R. (Famille. Accueil. Reference) 1985 inc.",
+    "description_fr": "Maison d'aide et d'hébergement à Trois-Rivières. Elle accueille et accompagne des femmes violentées et leurs enfants dans un cadre confidentiel.",
+    "sources": [
+      "https://maisonlefar.ca/",
+      "https://fmhf.ca/maisons/le-far-1985/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Georgesville inc.",
+    "description_fr": "Établissement hôtelier à Saint-Georges. Les répertoires d'affaires le classent dans l'hébergement et les commerces, avec des activités de restauration et d'accueil.",
+    "sources": [
+      "https://www.cebeauce.com/membre/136-le-georgesville-inc",
+      "https://www.zoominfo.com/c/le-georgesville/355436803"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Grand Chemin inc.",
+    "description_fr": "Organisme sans but lucratif offrant des services gratuits aux adolescents de 12 à 17 ans. Ses centres accompagnent les jeunes touchés par la toxicomanie, le jeu excessif ou la cyberdépendance.",
+    "sources": [
+      "https://www.legrandchemin.qc.ca/",
+      "https://www.indexsante.ca/therapeutes-therapies/montreal/9316/le-grand-chemin-centre-de-montreal.php"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Groupe Je Recois",
+    "description_fr": "Groupe de services alimentaires à Québec. L'entreprise opère des services traiteur, du prêt-à-manger et d'autres activités de transformation alimentaire.",
+    "sources": [
+      "https://www.groupejerecois.ca/",
+      "https://www.groupejerecois.ca/a-propos-du-groupe-je-recois/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Groupe Jean Coutu (PJC) inc.",
+    "description_fr": "Société québécoise de pharmacies franchisées et de commerce de détail de produits pharmaceutiques. Elle est basée à Longueuil et fait partie du groupe Metro.",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Groupe_Jean_Coutu",
+      "https://www.jeancoutu.com/localisateur-succursale/longueuil-1750-boulevard-jacques-cartier-est-j4n-1c2/296/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "name": "Le Groupe Les Manoirs du Quebec inc. Division Hotel Manoir Victoria",
+    "description_fr": "Exploitant hôtelier à Québec, lié à l'Hôtel Manoir Victoria. Les sources publiques le classent dans l'hébergement et l'hôtellerie.",
+    "sources": [
+      "https://www.racj.gouv.qc.ca/",
+      "https://search.infobelpro.com/canada/en/businessdetails/CA/0359250127"
+    ],
+    "confidence": "medium"
+  }
+]
